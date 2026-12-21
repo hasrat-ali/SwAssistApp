@@ -25,7 +25,13 @@
     "sketchware pro json",
     "sketchware pro sqlite",
     "sketchware tutorial",
-    "sketchware firebase"
+    "sketchware firebase",
+    "sketchware pro listview",
+    "sketchware pro webview",
+    "sketchware pro dialog",
+    "sketchware pro sharedpreferences",
+    "sketchware pro intent",
+    "sketchware pro api"
   ],
   "bonusTopics": [
     "firebase",
@@ -67,6 +73,6 @@
   "maxPerChannel": 15,
   "maxResultsPerChannel": 20,
   "maxResultsPerQuery": 50,
-  "minScore": 40,
+  "minScore": 30,
   "maxItems": 200
 }
