@@ -1,10 +1,36 @@
 {
-  "trustedChannels": [],
+  "trustedChannels": [
+    {
+      "handle": "@sketchwarehelp",
+      "channelId": "UCHV-AIY0BUHlKqRAZTqxSqw"
+    },
+    {
+      "handle": "@sw_assist",
+      "channelId": "UCQMNR2g3Mxk5AI5lhittu5g"
+    },
+    {
+      "handle": "@nicesapien",
+      "channelId": "UCdjL63QE149ABFDWa7HWUww"
+    }
+  ],
   "searchKeywords": [
     "sketchware pro",
     "sketchware pro tutorial",
     "sketchware pro blocks",
-    "sketchware pro firebase"
+    "sketchware pro firebase",
+    "sketchware pro custom blocks",
+    "sketchware pro recyclerview",
+    "sketchware pro admob",
+    "sketchware pro unity ads",
+    "sketchware pro json",
+    "sketchware pro sqlite",
+    "sketchware tutorial",
+    "sketchware firebase"
+  ],
+  "bonusTopics": [
+    "firebase",
+    "admob",
+    "unity ads"
   ],
   "blocklistTerms": [
     "#shorts",
@@ -37,6 +63,10 @@
     "reel"
   ],
   "minDurationSeconds": 90,
+  "minViewsOlderThan7Days": 50,
+  "maxPerChannel": 15,
+  "maxResultsPerChannel": 20,
+  "maxResultsPerQuery": 50,
   "minScore": 40,
   "maxItems": 200
 }
