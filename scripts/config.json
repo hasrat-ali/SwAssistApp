@@ -1,0 +1,25 @@
+{
+  "trustedChannels": [],
+  "searchKeywords": [
+    "sketchware pro",
+    "sketchware pro tutorial",
+    "sketchware pro blocks",
+    "sketchware pro firebase"
+  ],
+  "blocklistTerms": [
+    "#shorts",
+    "shorts",
+    "free fire",
+    "pubg",
+    "bgmi",
+    "mod apk",
+    "hack",
+    "crack",
+    "tiktok",
+    "status video",
+    "reel"
+  ],
+  "minDurationSeconds": 90,
+  "minScore": 40,
+  "maxItems": 200
+}
