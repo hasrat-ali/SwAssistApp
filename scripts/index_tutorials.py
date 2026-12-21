@@ -64,7 +64,13 @@ def is_blocked(title: str, description: str, duration_seconds: int, config: dict
         return True
     haystack = f"{title}\n{description}".lower()
     for term in config.get("blocklistTerms", []):
-        if term.lower() in haystack:
+        needle = term.lower().strip()
+        if not needle:
+            continue
+        if needle[0].isalnum() and needle[-1].isalnum():
+            if re.search(rf"\b{re.escape(needle)}\b", haystack):
+                return True
+        elif needle in haystack:
             return True
     return False
 
