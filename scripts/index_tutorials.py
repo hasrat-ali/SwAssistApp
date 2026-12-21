@@ -145,11 +145,17 @@ def compute_score(
     elif days_old <= 7:
         recency_pts = 25
     elif days_old <= 30:
-        recency_pts = 18
+        recency_pts = 22
     elif days_old <= 90:
-        recency_pts = 12
+        recency_pts = 18
     elif days_old <= 365:
-        recency_pts = 6
+        recency_pts = 14
+    elif days_old <= 730:
+        recency_pts = 10
+    elif days_old <= 1095:
+        recency_pts = 7
+    elif days_old <= 1825:
+        recency_pts = 4
     else:
         recency_pts = 0
 
@@ -455,6 +461,11 @@ def run_self_test(config: dict) -> None:
     assert out[0]["score"] == 98
     assert out[0]["isTrustedChannel"] is True
     assert out[0]["thumbnailUrl"].endswith("/hqdefault.jpg")
+
+    _, b2y = compute_score("Sketchware Pro Guide", "", [], 300, 500, 30, False, 500, [])
+    _, b4y = compute_score("Sketchware Pro Guide", "", [], 300, 500, 30, False, 1400, [])
+    _, b6y = compute_score("Sketchware Pro Guide", "", [], 300, 500, 30, False, 2200, [])
+    assert b2y["recency"] == 10 and b4y["recency"] == 4 and b6y["recency"] == 0
     print("Self-test passed:", json.dumps(out[0], indent=2))
 
 
