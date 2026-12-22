@@ -138,22 +138,22 @@ def compute_score(
     days_old: int | None,
     bonus_topics: list[str],
 ) -> tuple[int, dict[str, int]]:
-    trusted_pts = 30 if is_trusted else 0
+    trusted_pts = 12 if is_trusted else 0
 
     if days_old is None:
         recency_pts = 0
     elif days_old <= 7:
-        recency_pts = 25
+        recency_pts = 35
     elif days_old <= 30:
-        recency_pts = 22
+        recency_pts = 30
     elif days_old <= 90:
-        recency_pts = 18
+        recency_pts = 24
     elif days_old <= 365:
-        recency_pts = 14
+        recency_pts = 18
     elif days_old <= 730:
-        recency_pts = 10
+        recency_pts = 13
     elif days_old <= 1095:
-        recency_pts = 7
+        recency_pts = 8
     elif days_old <= 1825:
         recency_pts = 4
     else:
@@ -166,38 +166,38 @@ def compute_score(
 
     relevance_pts = 0
     if "sketchware" in title_l:
-        relevance_pts += 10
+        relevance_pts += 12
     elif "sketchware" in desc_l or "sketchware" in tags_l:
-        relevance_pts += 5
+        relevance_pts += 6
 
     if any(term in title_l or term in desc_l for term in CORE_TUTORIAL_TERMS):
-        relevance_pts += 5
+        relevance_pts += 6
 
     topic_pts = 0
     for topic in bonus_topics:
         if topic.lower() in combined_l:
-            topic_pts += 5
-    relevance_pts += min(topic_pts, 10)
-    relevance_pts = min(relevance_pts, 25)
+            topic_pts += 6
+    relevance_pts += min(topic_pts, 12)
+    relevance_pts = min(relevance_pts, 30)
 
     engagement_pts = 0
     if 180 <= duration_seconds <= 1800:
-        engagement_pts += 6
+        engagement_pts += 7
 
     if view_count >= 5000:
-        engagement_pts += 8
+        engagement_pts += 9
     elif view_count >= 1000:
         engagement_pts += 6
     elif view_count >= 300:
         engagement_pts += 3
 
     if like_count >= 100:
-        engagement_pts += 6
+        engagement_pts += 7
     elif like_count >= 25:
         engagement_pts += 4
     elif like_count >= 5:
         engagement_pts += 2
-    engagement_pts = min(engagement_pts, 20)
+    engagement_pts = min(engagement_pts, 23)
 
     total = min(trusted_pts + recency_pts + relevance_pts + engagement_pts, 100)
     breakdown = {
@@ -457,15 +457,15 @@ def run_self_test(config: dict) -> None:
     out = process_videos(sample, {}, config, now=ref_now)
     assert len(out) == 1 and out[0]["videoId"] == "trusted_recent_topic", f"Unexpected output: {out}"
     b = out[0]["scoreBreakdown"]
-    assert b["trusted"] == 30 and b["recency"] == 25 and b["relevance"] == 25 and b["engagement"] == 18
-    assert out[0]["score"] == 98
+    assert b["trusted"] == 12 and b["recency"] == 35 and b["relevance"] == 30 and b["engagement"] == 20
+    assert out[0]["score"] == 97
     assert out[0]["isTrustedChannel"] is True
     assert out[0]["thumbnailUrl"].endswith("/hqdefault.jpg")
 
     _, b2y = compute_score("Sketchware Pro Guide", "", [], 300, 500, 30, False, 500, [])
     _, b4y = compute_score("Sketchware Pro Guide", "", [], 300, 500, 30, False, 1400, [])
     _, b6y = compute_score("Sketchware Pro Guide", "", [], 300, 500, 30, False, 2200, [])
-    assert b2y["recency"] == 10 and b4y["recency"] == 4 and b6y["recency"] == 0
+    assert b2y["recency"] == 13 and b4y["recency"] == 4 and b6y["recency"] == 0
     print("Self-test passed:", json.dumps(out[0], indent=2))
 
 

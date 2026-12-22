@@ -70,7 +70,7 @@
   ],
   "minDurationSeconds": 90,
   "minViewsOlderThan7Days": 50,
-  "maxPerChannel": 15,
+  "maxPerChannel": 8,
   "maxResultsPerChannel": 20,
   "maxResultsPerQuery": 50,
   "minScore": 30,
