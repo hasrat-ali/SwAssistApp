@@ -2,7 +2,9 @@ name: Index YouTube Tutorials
 
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    # Twice daily before peak GA4 IST tutorial hours (14:00-15:59 & 20:00-23:59 IST)
+    # 08:00 UTC = 13:30 IST, 14:00 UTC = 19:30 IST
+    - cron: "0 8,14 * * *"
   workflow_dispatch:
 
 permissions:
