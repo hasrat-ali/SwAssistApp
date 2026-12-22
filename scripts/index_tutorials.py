@@ -8,6 +8,7 @@ import os
 from pathlib import Path
 import re
 import sys
+import unicodedata
 import urllib.parse
 import urllib.request
 
@@ -30,6 +31,41 @@ ADVANCED_TERMS = (
 )
 
 CORE_TUTORIAL_TERMS = ("pro", "tutorial", "block", "guide")
+
+NON_ENGLISH_LATIN_TERMS = (
+    "kaise",
+    "banaye",
+    "kya",
+    "hindi",
+    "urdu",
+    "bangla",
+    "bengali",
+    "diye",
+    "cara",
+    "membuat",
+    "indonesia",
+    "aula",
+    "como hacer",
+    "español",
+    "portugues",
+)
+
+
+def is_non_english(title: str, description: str, default_lang: str, default_audio_lang: str) -> bool:
+    for lang in (default_lang, default_audio_lang):
+        code = (lang or "").strip().lower()
+        if code and not code.startswith("en"):
+            return True
+
+    text = f"{title}\n{description[:200]}"
+    for ch in text:
+        if ch.isalpha() and ord(ch) > 127:
+            name = unicodedata.name(ch, "")
+            if "LATIN" not in name:
+                return True
+
+    text_l = text.lower()
+    return any(re.search(rf"\b{re.escape(term)}\b", text_l) for term in NON_ENGLISH_LATIN_TERMS)
 
 
 def parse_iso_duration(duration_str: str) -> int:
@@ -137,6 +173,8 @@ def compute_score(
     is_trusted: bool,
     days_old: int | None,
     bonus_topics: list[str],
+    default_lang: str = "",
+    default_audio_lang: str = "",
 ) -> tuple[int, dict[str, int]]:
     trusted_pts = 12 if is_trusted else 0
 
@@ -199,12 +237,15 @@ def compute_score(
         engagement_pts += 2
     engagement_pts = min(engagement_pts, 23)
 
-    total = min(trusted_pts + recency_pts + relevance_pts + engagement_pts, 100)
+    language_pts = -15 if is_non_english(title, description, default_lang, default_audio_lang) else 0
+
+    total = max(0, min(trusted_pts + recency_pts + relevance_pts + engagement_pts + language_pts, 100))
     breakdown = {
         "trusted": trusted_pts,
         "recency": recency_pts,
         "relevance": relevance_pts,
         "engagement": engagement_pts,
+        "language": language_pts,
     }
     return total, breakdown
 
@@ -317,6 +358,8 @@ def process_videos(
         channel_id = (snippet.get("channelId") or "").strip()
         published_at = snippet.get("publishedAt") or ""
         live_status = (snippet.get("liveBroadcastContent") or "none").lower()
+        default_lang = snippet.get("defaultLanguage") or ""
+        default_audio_lang = snippet.get("defaultAudioLanguage") or ""
 
         duration_seconds = parse_iso_duration(content_details.get("duration", ""))
         view_count = int(stats.get("viewCount") or 0)
@@ -348,6 +391,8 @@ def process_videos(
             is_trusted=is_trusted,
             days_old=days_old,
             bonus_topics=bonus_topics,
+            default_lang=default_lang,
+            default_audio_lang=default_audio_lang,
         )
         if score < min_score:
             continue
@@ -457,7 +502,7 @@ def run_self_test(config: dict) -> None:
     out = process_videos(sample, {}, config, now=ref_now)
     assert len(out) == 1 and out[0]["videoId"] == "trusted_recent_topic", f"Unexpected output: {out}"
     b = out[0]["scoreBreakdown"]
-    assert b["trusted"] == 12 and b["recency"] == 35 and b["relevance"] == 30 and b["engagement"] == 20
+    assert b["trusted"] == 12 and b["recency"] == 35 and b["relevance"] == 30 and b["engagement"] == 20 and b["language"] == 0
     assert out[0]["score"] == 97
     assert out[0]["isTrustedChannel"] is True
     assert out[0]["thumbnailUrl"].endswith("/hqdefault.jpg")
@@ -466,6 +511,8 @@ def run_self_test(config: dict) -> None:
     _, b4y = compute_score("Sketchware Pro Guide", "", [], 300, 500, 30, False, 1400, [])
     _, b6y = compute_score("Sketchware Pro Guide", "", [], 300, 500, 30, False, 2200, [])
     assert b2y["recency"] == 13 and b4y["recency"] == 4 and b6y["recency"] == 0
+    _, b_hi = compute_score("Sketchware Pro Tutorial Hindi", "", [], 300, 500, 30, False, 10, [], default_audio_lang="hi")
+    assert b_hi["language"] == -15
     print("Self-test passed:", json.dumps(out[0], indent=2))
 
 
