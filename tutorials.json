@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T15:28:20.265094+00:00",
+  "generatedAt": "2026-12-24T15:22:23.483546+00:00",
   "count": 200,
   "tutorials": [
     {
@@ -27,31 +27,6 @@
         "language": 0
       },
       "publishedAt": "2025-07-07T07:30:33Z"
-    },
-    {
-      "videoId": "xrCUkMnzM8Q",
-      "title": "Create a beautiful AUTOMATIC IMAGE SLIDER in Sketchware Pro",
-      "description": "I'll show you how to create a smooth sliding image carousel with rounded corners and borders using simple Java code. \ud83d\ude80\n\nNo complicated blocks. No extra libraries!\n\nWatch, learn and improve your Sketchware Pro skills.\n\n\ud83d\udc4d Like, Comment and Subscribe for more tutorials!\n\n#SketchwarePro #ImageSlider #Sketchware #AddSourceDirectly #AndroidDevelopment #JavaProgramming #AppDevelopment",
-      "url": "https://www.youtube.com/watch?v=xrCUkMnzM8Q",
-      "thumbnailUrl": "https://i.ytimg.com/vi/xrCUkMnzM8Q/hqdefault.jpg",
-      "type": "video",
-      "filter": "advanced",
-      "duration": "09:29",
-      "durationSeconds": 569,
-      "author": "All About Techs",
-      "channelId": "UCqDKNn4U57oAUqJhU9y6Mgg",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 60,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 35,
-        "relevance": 18,
-        "engagement": 7,
-        "language": 0
-      },
-      "publishedAt": "2026-12-22T15:41:14Z"
     },
     {
       "videoId": "b7QdyYn4T2E",
@@ -277,6 +252,31 @@
         "language": 0
       },
       "publishedAt": "2025-01-28T12:05:56Z"
+    },
+    {
+      "videoId": "9leEw1bYD7I",
+      "title": "ADD CUSTOM UPDATE DIALOG IN ANY APP \ud83d\udd25 | Sketchware Tutorial | Professional Update Popup",
+      "description": "\ud83d\udd25 ADD CUSTOM UPDATE DIALOG IN ANY APP \ud83d\udd25\n\nIn this video, I\u2019ll show you how to add a professional Custom Update Dialog in any Android App using Sketchware. \ud83d\ude80\n\nTELEGRAM JOIN\nhttps://t.me/vipnikhilgaming0\nROCKY XYZ \nhttps://t.me/+oTrybzpNcoM5ZDg1\nSTORMFF \nhttps://t.me/BIJAYMODX\n\nGET USERNAME OR PASSWORD \nhttps://t.me/vipnikhilgaming0\n\n\u2728 WHAT YOU\u2019LL LEARN:\n\u2022 Custom Update Dialog\n\u2022 New Update Available ",
+      "url": "https://www.youtube.com/watch?v=9leEw1bYD7I",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9leEw1bYD7I/hqdefault.jpg",
+      "type": "video",
+      "filter": "advanced",
+      "duration": "06:46",
+      "durationSeconds": 406,
+      "author": "THE KNOWLEDGE HUB",
+      "channelId": "UCBhiZJ7bt0idt4khzRswF2w",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 53,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 18,
+        "relevance": 18,
+        "engagement": 17,
+        "language": 0
+      },
+      "publishedAt": "2026-09-06T16:02:53Z"
     },
     {
       "videoId": "V2EHvZ7_2ng",
@@ -529,6 +529,31 @@
       "publishedAt": "2023-12-30T14:24:50Z"
     },
     {
+      "videoId": "l-MfWtXXzE0",
+      "title": "How to shizuku copy asset in sketchware tutorial #sketchware",
+      "description": "Shizuku in sketchware tutorial \n#matrix\n#sketchware #windows #firebasedatabasetutorial #tech #firebasetutorial #sketchware #injector #tricks #androidappdeveloper \nContact to make well. Paid project \n@Android_Master_admin\n#sketchware #androidappdeveloper #injector \n#sketchware #firebasedatabasetutorial \n#sketchwareinhindivideos #sketchwaretutorials #sketchwarevideos #sketchshare #video #sketchwarea",
+      "url": "https://www.youtube.com/watch?v=l-MfWtXXzE0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/l-MfWtXXzE0/hqdefault.jpg",
+      "type": "video",
+      "filter": "advanced",
+      "duration": "10:43",
+      "durationSeconds": 643,
+      "author": "ANDROID SKETCHWARE MASTER",
+      "channelId": "UCFINjunyJF043GLxSvqXMAw",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 51,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 13,
+        "relevance": 30,
+        "engagement": 23,
+        "language": -15
+      },
+      "publishedAt": "2025-01-23T07:51:22Z"
+    },
+    {
       "videoId": "h4v30Nw73B8",
       "title": "How to implement admob Rewarded Ads in Sketchware using Local Libraries",
       "description": "This video tutorial will show you how to implement Rewarded Ads in your Sketchware projects using the Google Mobile Ads SDK. Rewarded Ads are a type of ad that users can watch in exchange for a reward, such as in-app currency or a power-up. They are a great way to keep users engaged with your apps and generate revenue.\n\nIf you're interested in learning more about how to implement Rewarded Ads in S",
@@ -652,31 +677,6 @@
         "language": 0
       },
       "publishedAt": "2022-04-10T11:15:25Z"
-    },
-    {
-      "videoId": "Vsr3hODluew",
-      "title": "iOS dialog stylish project in sketchware pro #AndroidAppdeveloper#sketchware #aauraparti",
-      "description": "iOS dialog stylish project in sketchware pro #AndroidAppdeveloper#sketchware #aauraparti\n\n\nproject download link....\nhttps://drive.google.com/file/d/1Qu4QH8_OM8XWLQQOMMSA-slOYR3Zu3zs/view?usp=drivesdk\n\nProjectBox Apk Download link1..\ud83d\udc47 go telegram link\nhttps://t.me/aaurapartiofficial/51\n\n\nproject Box app fdb download link2...\nhttps://firebasestorage.googleapis.com/v0/b/testapp-958ce.appspot.com/o/P",
-      "url": "https://www.youtube.com/watch?v=Vsr3hODluew",
-      "thumbnailUrl": "https://i.ytimg.com/vi/Vsr3hODluew/hqdefault.jpg",
-      "type": "video",
-      "filter": "advanced",
-      "duration": "06:00",
-      "durationSeconds": 360,
-      "author": "Aauraparti",
-      "channelId": "UCG7RljVfRVg9R53dUui9tsQ",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 50,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 8,
-        "relevance": 30,
-        "engagement": 12,
-        "language": 0
-      },
-      "publishedAt": "2024-04-28T13:24:07Z"
     },
     {
       "videoId": "bdAXvk5Nsfo",
@@ -879,6 +879,56 @@
       "publishedAt": "2024-07-06T05:30:06Z"
     },
     {
+      "videoId": "YJF2-Nk-FCE",
+      "title": "Creating a VPN App in Sketchware Pro: Step-by-Step Tutorial",
+      "description": "In this video, I'll guide you through the process of developing a VPN app using Sketchware Pro. Whether you're a beginner or an experienced developer, this tutorial covers everything you need to know, from setting up your project to configuring the VPN features. Join me as we dive into the world of app development with Sketchware Pro and create a fully functional VPN app together. Don't forget to ",
+      "url": "https://www.youtube.com/watch?v=YJF2-Nk-FCE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/YJF2-Nk-FCE/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "10:32",
+      "durationSeconds": 632,
+      "author": "SketchPro",
+      "channelId": "UCYmu0zRcWvNhAuF3JEvZvJw",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 49,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 8,
+        "relevance": 18,
+        "engagement": 23,
+        "language": 0
+      },
+      "publishedAt": "2024-06-30T02:30:07Z"
+    },
+    {
+      "videoId": "POkYfBU40N8",
+      "title": "How to make Mod Menu in Sketchware | Full Tutorial | Part 1",
+      "description": "Hello everyone for today's video i will show you how to make mod menus in sketchware this is part 1 like share and comment for the part 2 and don't forget to subscribe to my youtube channel because your subscription makes me happy\ud83d\ude0a\n\nDISCLAIMER :\nThis channel does not promote any illegal activities all content productive by this channel is for educational purposes only... \n\nDear Moonton \nIf you don",
+      "url": "https://www.youtube.com/watch?v=POkYfBU40N8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/POkYfBU40N8/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "12:36",
+      "durationSeconds": 756,
+      "author": "Cyber Cronus",
+      "channelId": "UC3K4gG-oKP8pVkakyZ-bBtQ",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 49,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 8,
+        "relevance": 18,
+        "engagement": 23,
+        "language": 0
+      },
+      "publishedAt": "2024-02-15T16:09:54Z"
+    },
+    {
       "videoId": "5ch4Yf0a8_Q",
       "title": "How to add AdMob Interstitial ads in Sketchware Pro",
       "description": "In this video, I will show you how to implement Google Mobile Ads SDK Interstitial ads into your Sketchware projects using local library or library dependency\n\nThis tutorial is perfect for anyone who wants to learn how to monetize their apps built using Sketchware with AdMob interstitial ads.\n\nI also provide links to my other AdMob tutorials, as well as my Telegram channel and blog, where you can ",
@@ -1079,6 +1129,31 @@
       "publishedAt": "2020-08-08T15:09:32Z"
     },
     {
+      "videoId": "TM1GTUrHAn0",
+      "title": "Firebase push notification activity in sketchware/Aaura Technical",
+      "description": "Firebase push notification activity in sketchware\n\n/Aaura Technical\n\n\nMain koshish karta hun apne aap ko improve karta hun aapke liye Behtar se behtar quality content videos banane ki, Main Itna hi Kahana chahta hun Shayad Aapko Hamari yah video Pasand Aaya hoga,\nTo aap\u00a0 is video ko like kar sakte hain Agar Pasand Nahin Hai to dislike bhi kar sakte hai aur comment Karke bataiye aapka upnayan aur a",
+      "url": "https://www.youtube.com/watch?v=TM1GTUrHAn0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/TM1GTUrHAn0/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "16:19",
+      "durationSeconds": 979,
+      "author": "Aauraparti",
+      "channelId": "UCG7RljVfRVg9R53dUui9tsQ",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 47,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 0,
+        "relevance": 24,
+        "engagement": 23,
+        "language": 0
+      },
+      "publishedAt": "2020-05-03T13:02:38Z"
+    },
+    {
       "videoId": "Z3TE6MYtnNM",
       "title": "How To Add Admob Ads In Sketchware  Project || By Developer Partha",
       "description": "How To Add Admob Ads In Sketchware  Project\n\n\nTest Ads Unit Id Link :- https://goo.gl/BBDNqu\n\nFacebook Page Link :- https://m.facebook.com/DeveloperPartha/\n\nInstagram Page Link :-\n\nhttps://www.instagram.com/developerpartha\n\n\n$$ Donation Support Link :- https://goo.gl/NtLnEj\n\n\nAnd Don't Forgot to Watch My Other Videos...!!!\n\n*********All My App Link In Play Store **********\n\n\n1) Ad Injector App Lin",
@@ -1254,31 +1329,6 @@
       "publishedAt": "2026-08-26T13:52:26Z"
     },
     {
-      "videoId": "KZW_bRPME4M",
-      "title": "Liquid Glass Anim Tutorial - Sketchware Premium",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=KZW_bRPME4M",
-      "thumbnailUrl": "https://i.ytimg.com/vi/KZW_bRPME4M/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "06:41",
-      "durationSeconds": 401,
-      "author": "SketchwareMusic",
-      "channelId": "UCjzs5Uy3iGaoMMeDwE-PhMQ",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 45,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 18,
-        "relevance": 18,
-        "engagement": 9,
-        "language": 0
-      },
-      "publishedAt": "2026-07-17T06:40:33Z"
-    },
-    {
       "videoId": "IlDqH8soOnM",
       "title": "One device login full project swb, how to secure firebase in panel #sketchware",
       "description": "new one device login full project \nnew panel project \nnew sketchware project \nhow to secure firebase \nnew panel create project \n#sketchware #firebasetutorial #how to secure firebase\n\n**Important Links & Resources:**\n**Please subscribe to my channel \ud83d\ude4f**\n\n- **Download  swb \ud83d\udc47**: [Download Link](https://t.me/ANDROID_SKETCHWARE_MASTER/1030)\n\n\nDownload  full .sketchware \ud83d\udc47**: [Download Link](https://t.me",
@@ -1354,15 +1404,40 @@
       "publishedAt": "2024-12-28T05:44:22Z"
     },
     {
-      "videoId": "3di9CHDymrc",
-      "title": "list items calling save items project in sketchware pro #AndroidAppdeveloper #sketchware",
-      "description": "list items calling save items project in sketchware pro #AndroidAppdeveloper #sketchware #Aauraparti \n\nswb project file download link....\nhttps://drive.google.com/file/d/17JIXCzvXks5_Iq0OX6xuwzkc-k2RgCMD/view?usp=drivesdk\n\n\nid...20272\n\nProjectBox Apk Download link..\n\nhttps://t.me/aaurapartiofficial/14 \n\n Friends if you want to download Project Box APK\ndownload telegram app and my channel name Aaur",
-      "url": "https://www.youtube.com/watch?v=3di9CHDymrc",
-      "thumbnailUrl": "https://i.ytimg.com/vi/3di9CHDymrc/hqdefault.jpg",
+      "videoId": "Vr6SFimih-s",
+      "title": "Sketchware Tutorial For Beginners",
+      "description": "Sketchware Tutorial For Beginners - an overview of the sketchware pro interface for beginners. Create Android apps with your smartphone\n\nDownload sketchware;\nhttps://bit.ly/sketchwarepro-dd\n\n#Sketchwaretutorialforbeginners\n#sketchwaretutorials\n#sketchwarepro\n#sketchware tutorials 2023\n#sketchwaretutorials",
+      "url": "https://www.youtube.com/watch?v=Vr6SFimih-s",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Vr6SFimih-s/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "18:18",
+      "durationSeconds": 1098,
+      "author": "UNCLE B MEDIA NETWORK",
+      "channelId": "UCEod7gggQiQE7QA6vJxWzTA",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 45,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 4,
+        "relevance": 18,
+        "engagement": 23,
+        "language": 0
+      },
+      "publishedAt": "2023-07-26T01:10:53Z"
+    },
+    {
+      "videoId": "Ea6zfWGdtvw",
+      "title": "transition animation intent Activity project in sketchware pro #AndroidAppdeveloper #sketchware",
+      "description": "transition animation intent Activity project in sketchware pro #AndroidAppdeveloper #sketchware #Aauraparti \n\nswb project download link..\nhttps://drive.google.com/file/d/1lEkYWXC0AxT0ryj61aGXAJustASKkgEg/view?usp=drivesdk\n\nProjectBox Apk Download link..\n\nhttps://t.me/aaurapartiofficial/14 \n\n Friends if you want to download Project Box APK\ndownload telegram app and my channel name Aauraparti \ndownl",
+      "url": "https://www.youtube.com/watch?v=Ea6zfWGdtvw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Ea6zfWGdtvw/hqdefault.jpg",
       "type": "video",
       "filter": "advanced",
-      "duration": "06:00",
-      "durationSeconds": 360,
+      "duration": "07:35",
+      "durationSeconds": 455,
       "author": "Aauraparti",
       "channelId": "UCG7RljVfRVg9R53dUui9tsQ",
       "isTrustedChannel": false,
@@ -1376,7 +1451,7 @@
         "engagement": 17,
         "language": 0
       },
-      "publishedAt": "2023-04-05T16:57:09Z"
+      "publishedAt": "2023-05-11T15:57:56Z"
     },
     {
       "videoId": "bg4CLcuDmCw",
@@ -1404,15 +1479,15 @@
       "publishedAt": "2023-03-27T12:43:58Z"
     },
     {
-      "videoId": "T_3DBTAe6aM",
-      "title": "Staggered grid layout manager with recyculerview activity  project in sketchware pro #sketchware",
-      "description": "Staggered grid layout manager with recyculerview activity  project in sketchware pro #AndroidAppdeveloper #sketchware #Aauraparti\n\nproject download link...\nhttps://drive.google.com/file/d/1Q2ud_cnFj5TZHaSDtfPKOKkc3XTYJpTL/view?usp=drivesdk\n\nhttps://web.sketchub.in/p/16470\n\nProjectBox Apk Download link..\n\nhttps://t.me/aaurapartiofficial/14 \n\n Friends if you want to download Project Box APK\ndownload",
-      "url": "https://www.youtube.com/watch?v=T_3DBTAe6aM",
-      "thumbnailUrl": "https://i.ytimg.com/vi/T_3DBTAe6aM/hqdefault.jpg",
+      "videoId": "cpFR92Sox34",
+      "title": "all admob ad activity project in sketchware pro #AndroidAppdeveloper #sketchware #Aauraparti",
+      "description": "all admob ad activity project in sketchware pro #AndroidAppdeveloper #sketchware #Aauraparti\n\nadmob banner add interstitial ad Rewarded ads native ads Interstitial rewarded ad\n\nproject download link...\nhttps://drive.google.com/file/d/18ROpvts1LsB5Orh7Jjq-G0PZyMfYyDqM/view?usp=drivesdk\n\ncustom blocks component download link...\nhttps://drive.google.com/file/d/18R5fOeFhnf2n0Ko76xALpdWtyRXsXwto/view?u",
+      "url": "https://www.youtube.com/watch?v=cpFR92Sox34",
+      "thumbnailUrl": "https://i.ytimg.com/vi/cpFR92Sox34/hqdefault.jpg",
       "type": "video",
       "filter": "advanced",
-      "duration": "08:38",
-      "durationSeconds": 518,
+      "duration": "15:20",
+      "durationSeconds": 920,
       "author": "Aauraparti",
       "channelId": "UCG7RljVfRVg9R53dUui9tsQ",
       "isTrustedChannel": false,
@@ -1426,7 +1501,7 @@
         "engagement": 17,
         "language": 0
       },
-      "publishedAt": "2022-09-16T13:46:37Z"
+      "publishedAt": "2022-11-08T12:27:13Z"
     },
     {
       "videoId": "li25eP7Zxxc",
@@ -1477,31 +1552,6 @@
         "language": 0
       },
       "publishedAt": "2022-06-28T18:18:42Z"
-    },
-    {
-      "videoId": "QyKymPmGhYU",
-      "title": "How To Make a HTML Viewer in Sketchware.",
-      "description": "Hey guys, \nWelcome Back to Thunkable Tutorial Series. So today in this Video we will Learn How To Make a HTML Viewer in Sketchware.\n\n\u2665\ufe0f SUBSCRIBE It's free:- https://bit.ly/2YYp0ht\n\n\ud83d\udccc Be Our Patreon Member: https://www.patreon.com/Sketchware_Expert\n\n\ud83d\udcb8 DONATE MONEY: https://bit.ly/3eGpAaJ\n(With PayPal \ud83d\udc46)\n\n--------------------------------------------------------------------------------\n\ud83c\udfac Related Tut",
-      "url": "https://www.youtube.com/watch?v=QyKymPmGhYU",
-      "thumbnailUrl": "https://i.ytimg.com/vi/QyKymPmGhYU/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "04:32",
-      "durationSeconds": 272,
-      "author": "Sketchware Expert",
-      "channelId": "UC-ftALv6BLXJu-z83EwbGCQ",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 45,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 4,
-        "relevance": 18,
-        "engagement": 23,
-        "language": 0
-      },
-      "publishedAt": "2022-06-08T12:30:11Z"
     },
     {
       "videoId": "rDkcUT3-VEs",
@@ -1729,6 +1779,31 @@
       "publishedAt": "2022-07-30T12:42:28Z"
     },
     {
+      "videoId": "sQc2z0YUF9E",
+      "title": "#Real #Admob #Ads in #Sketchware #Pro | Part 1",
+      "description": "#Real #Admob #Ads in #Sketchware #Pro\n\n\nI am using sketchware pro Version 6.3.0 fix1\n\nJoin our telegram group\nhttps://telegram.dog/androidbulb_community\n\n\n\nRead out blog \nhttps://swrevo.blogspot.com/2021/06/admob-ads-in-sketchware.html?m=1",
+      "url": "https://www.youtube.com/watch?v=sQc2z0YUF9E",
+      "thumbnailUrl": "https://i.ytimg.com/vi/sQc2z0YUF9E/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "06:01",
+      "durationSeconds": 361,
+      "author": "SK Imagine Sketchware",
+      "channelId": "UCsM9Ob9KEoPvWnwvwRmrBUA",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 44,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 0,
+        "relevance": 24,
+        "engagement": 20,
+        "language": 0
+      },
+      "publishedAt": "2021-05-24T13:24:17Z"
+    },
+    {
       "videoId": "0Im930lSSm8",
       "title": "how to create a standard admob app with sketchware and earn money / 2023 full guide",
       "description": "In this video, I'm going to show you how to link your app to AdMob. You can also use this tutorial if you are looking for alternative ways of monetizing your Android app. I'll walk you through the process of creating an AdMob account, adding a new ad unit, and linking an Android project.\nIf u haven't please watch \nthe video below\n#admob earning app\n#how to create a standard admob application\nHOW T",
@@ -1754,29 +1829,29 @@
       "publishedAt": "2021-02-18T13:32:24Z"
     },
     {
-      "videoId": "fZbXt9HQhmc",
-      "title": "SKETCHWARE : Real Admob Ads Tutorial (Fix error)",
-      "description": "Hi guys .. Welcome back to another tutorial in this video Iam going to show you how to show real ads but unfortunately I wasn't able to do it in one video so I did it part by part .we will going to sign the apk in the next part. thanks for watching and if this video helped you consider subscribing and stay tuned for more\n\n   \n\n\n\nLike             Comment              Share       SUBSCRIBE",
-      "url": "https://www.youtube.com/watch?v=fZbXt9HQhmc",
-      "thumbnailUrl": "https://i.ytimg.com/vi/fZbXt9HQhmc/hqdefault.jpg",
+      "videoId": "VhgEp-UmCrQ",
+      "title": "\u062d\u0644 \u0645\u0634\u0643\u0644\u0629 \u0645\u0643\u062a\u0628\u0627\u062a Firebase \u0627\u0644\u0642\u062f\u064a\u0645\u0629 \u0641\u064a Sketchware Pro \u0646\u0647\u0627\u0626\u064a\u064b\u0627! \ud83d\ude80",
+      "description": "\ud83d\udd25 \u0625\u0632\u0627\u064a \u062a\u0633\u062a\u062e\u062f\u0645 \u0623\u062d\u062f\u062b \u0645\u0643\u062a\u0628\u0627\u062a Firebase \u0641\u064a Sketchware Pro\u061f\n\n\u0641\u064a \u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u062f\u0647 \u0647\u0646\u062a\u0639\u0644\u0645 \u0645\u0639 \u0628\u0639\u0636 \u0625\u0632\u0627\u064a \u0646\u0633\u062a\u062e\u062f\u0645 \u0623\u062d\u062f\u062b \u0645\u0643\u062a\u0628\u0627\u062a Firebase \u062f\u0627\u062e\u0644 Sketchware Pro \u0628\u062f\u0644 \u0627\u0644\u0627\u0639\u062a\u0645\u0627\u062f \u0639\u0644\u0649 \u0627\u0644\u0645\u0643\u062a\u0628\u0627\u062a \u0627\u0644\u0642\u062f\u064a\u0645\u0629\u060c \u0648\u0647\u0646\u0648\u0636\u062d \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0644\u0625\u0636\u0627\u0641\u0629 \u0648\u062a\u062d\u062f\u064a\u062b \u0627\u0644\u0645\u0643\u062a\u0628\u0627\u062a \u0628\u062f\u0648\u0646 \u0645\u0634\u0627\u0643\u0644 \u0623\u0648 \u062a\u0639\u0627\u0631\u0636\u0627\u062a \u0641\u064a \u0627\u0644\u0640Dependencies.\n\n\u0644\u0648 \u0628\u062a\u0633\u062a\u062e\u062f\u0645 Sketchware Pro \u0648\u0628\u062a\u0648\u0627\u062c\u0647 \u0645\u0634\u0627\u0643\u0644 \u0628\u0633\u0628\u0628 \u0625\u0635\u062f\u0627\u0631\u0627\u062a Firebase \u0627\u0644\u0642\u062f\u064a\u0645\u0629\u060c \u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u062f\u0647 \u0647\u064a\u0633\u0627\u0639\u062f\u0643 \u062a\u0639\u0631\u0641 \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0635\u062d \u0644\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0645\u0643\u062a\u0628\u0627\u062a Firebase \u0627\u0644\u062d\u062f\u064a",
+      "url": "https://www.youtube.com/watch?v=VhgEp-UmCrQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VhgEp-UmCrQ/hqdefault.jpg",
       "type": "video",
       "filter": "beginner",
-      "duration": "08:02",
-      "durationSeconds": 482,
-      "author": "GAMING GEAR SG",
-      "channelId": "UCjWDWH_aJ3eGAooai4Nw90A",
+      "duration": "08:04",
+      "durationSeconds": 484,
+      "author": "\u0643\u064a\u0645\u0648 \u0627\u0646\u062f\u0631\u0648\u064a\u062f",
+      "channelId": "UCxY4gpAiV4DJyPtcqwYWA0g",
       "isTrustedChannel": false,
       "sourceType": "youtube_indexed",
       "discoveryMethod": "keyword_search",
-      "score": 44,
+      "score": 43,
       "scoreBreakdown": {
         "trusted": 0,
-        "recency": 0,
+        "recency": 24,
         "relevance": 24,
-        "engagement": 20,
-        "language": 0
+        "engagement": 10,
+        "language": -15
       },
-      "publishedAt": "2020-09-15T14:14:20Z"
+      "publishedAt": "2026-10-21T10:17:55Z"
     },
     {
       "videoId": "aC4iLDDacA8",
@@ -2254,31 +2329,6 @@
       "publishedAt": "2022-05-15T02:13:48Z"
     },
     {
-      "videoId": "LiAHhn9h6F8",
-      "title": "Get URL contents Intent Filter in Sketchware Open URL in App - DreamPLAY Dev",
-      "description": "DIn this video we are going to learn how to open a url in your app and get contents of that specific URL.\nLike Youtube opens URL in app and load respective Video\nDreamStore opens Specific project based on the URL\nOr sketchub opens URL and let u download Projects.\nThis video only covers basic idea of this method.\nIf you want next part of this video let us know in comments.\n\nCodes:\nhttps://dreamplay",
-      "url": "https://www.youtube.com/watch?v=LiAHhn9h6F8",
-      "thumbnailUrl": "https://i.ytimg.com/vi/LiAHhn9h6F8/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "05:56",
-      "durationSeconds": 356,
-      "author": "DreamPLAY Dev",
-      "channelId": "UC9p0N1OG_eXxk-IxdfT8gxA",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 42,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 4,
-        "relevance": 18,
-        "engagement": 20,
-        "language": 0
-      },
-      "publishedAt": "2022-01-21T06:56:39Z"
-    },
-    {
       "videoId": "Biod959aNUo",
       "title": "Alert Dialogue with Cancelable in Sketchware Pro, Without Coding | Android Mobile",
       "description": "Alert Dialogue with Cancelable in Sketchware Pro | Without Coding | Android Mobile\n\nCodes 4 Android\nhttps://play.google.com/store/apps/details?id=com.codes4androidv2",
@@ -2354,17 +2404,17 @@
       "publishedAt": "2026-06-10T07:15:15Z"
     },
     {
-      "videoId": "JLYyghzmo7E",
-      "title": "Custom Alert & Progress Dialogs in Sketchware Pro (Step-by-Step Tutorial)",
-      "description": "Learn how to create and display custom alert dialogs and progress dialogs in Sketchware Pro in this comprehensive tutorial! We'll guide you through the process step-by-step, making it easy to implement these essential UI elements in your Android app projects. Using relevant keywords like \"Sketchware Pro,\" \"custom alert dialog,\" and \"progress dialog\" at the beginning ensures that viewers searching ",
-      "url": "https://www.youtube.com/watch?v=JLYyghzmo7E",
-      "thumbnailUrl": "https://i.ytimg.com/vi/JLYyghzmo7E/hqdefault.jpg",
+      "videoId": "OwFHvzzwYHQ",
+      "title": "I Created App My Talking Kiwi 4 In Sketchware Pro! New ChatBot New Talking and set image New Random",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=OwFHvzzwYHQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/OwFHvzzwYHQ/hqdefault.jpg",
       "type": "video",
-      "filter": "advanced",
-      "duration": "19:44",
-      "durationSeconds": 1184,
-      "author": "Celora",
-      "channelId": "UC8B1KTnM6FmG0DQA5WBJ1aw",
+      "filter": "beginner",
+      "duration": "01:47",
+      "durationSeconds": 107,
+      "author": "GD Apps",
+      "channelId": "UCOa2YIUY0S3uvrviDQDXwOA",
       "isTrustedChannel": false,
       "sourceType": "youtube_indexed",
       "discoveryMethod": "keyword_search",
@@ -2376,7 +2426,7 @@
         "engagement": 10,
         "language": 0
       },
-      "publishedAt": "2024-12-23T11:30:10Z"
+      "publishedAt": "2025-08-30T19:00:45Z"
     },
     {
       "videoId": "TKvTdjbk-sM",
@@ -2479,31 +2529,6 @@
       "publishedAt": "2021-08-13T14:34:23Z"
     },
     {
-      "videoId": "PaqazEz_AUA",
-      "title": "Play Pro App (Official App Launch) Created by 786 STUDIOS in Sketchware | Best Sketchware video App",
-      "description": "Play Pro App ( Official App launch )\n\nPlay Pro is one of the best online video sharing , streaming app made in sketchware\n\nPlay Pro App is created by 786 STUDIOS\n\nyou can download & try the Play pro app for free ( App Download link http://gestyy.com/eoPsAc )\n\nIf you want Project of Play Pro app then Contact here https://t.me/Official786STUDIOS\n\n \u00a9 786 STUDIOS \n\nIf You want to hire me , if you want",
-      "url": "https://www.youtube.com/watch?v=PaqazEz_AUA",
-      "thumbnailUrl": "https://i.ytimg.com/vi/PaqazEz_AUA/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "08:36",
-      "durationSeconds": 516,
-      "author": "786  STUDIOS",
-      "channelId": "UCrqWxx8kax4tGjq2N7i9tOQ",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 41,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 24,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2021-07-27T01:30:45Z"
-    },
-    {
       "videoId": "_cgw3U5v-04",
       "title": "Offline Firebase  data in Sketchware (Firebase persistence)",
       "description": "Hello friends, in this tutorial you will learn how to enable firebase catching (Persistent data). This is essential if you want to load data for offline usage or just keep your application always alive with content to chew on. I recommend for all chat projects, e-commerce and many more.\n\nEnable persistence with this code:\nFirebaseDatabase.getInstance().setPersistenceEnabled(true);\n\nYou can also ex",
@@ -2579,31 +2604,6 @@
       "publishedAt": "2021-05-19T05:54:36Z"
     },
     {
-      "videoId": "QIzWiJUBxRE",
-      "title": "how to load limited data from Firebase in sketchware",
-      "description": "when your apps grow they have more data . more data they slower they get, sometimes they even start lagging. so you can solve it by limiting the number of items you load from Firebase real-time database.\n\nfor this tutorial we are using sketchware pro 6.3.0 fix 1.\n\nBlocks used in this project can be found on jokhio Sketch Projects.\nhttps://www.mediafire.com/file/go6asw1yzrq5p6z/Jokhio_Sketch_Projec",
-      "url": "https://www.youtube.com/watch?v=QIzWiJUBxRE",
-      "thumbnailUrl": "https://i.ytimg.com/vi/QIzWiJUBxRE/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "12:32",
-      "durationSeconds": 752,
-      "author": "Jokhio Apps",
-      "channelId": "UCoEGdXrsTX85CUZUdQxTOGQ",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 41,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 24,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2021-04-25T10:35:39Z"
-    },
-    {
       "videoId": "TPPZE-8OvLI",
       "title": "Sketchware Project Signing .. using MT Manager show real Admob Ads  2021",
       "description": "Sketchware Pro 6.3 Download Link \n\nhttps://www.mediafire.com/file/9pr5v5o95deohyq/sk_pro_by_rayan_mark.apk/file",
@@ -2627,31 +2627,6 @@
         "language": 0
       },
       "publishedAt": "2021-03-23T23:03:19Z"
-    },
-    {
-      "videoId": "NRGV6dkAe0M",
-      "title": "One Click upload | Sketchware Firebase | how to Upload files in just one click",
-      "description": "this video shows how to upload files to firebase from your phone in apps made with sketchware.\n\nthere are two ways you might want to use \n1 Select and upload.\n2 Pre-definied path.\n\nin first case we are choosing a file with file picker component and then uploading it.\n\nin the second scenario we are uploading file from a file path which already defined while. programming the app.\n\nwhat can we do wit",
-      "url": "https://www.youtube.com/watch?v=NRGV6dkAe0M",
-      "thumbnailUrl": "https://i.ytimg.com/vi/NRGV6dkAe0M/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "12:42",
-      "durationSeconds": 762,
-      "author": "Jokhio Apps",
-      "channelId": "UCoEGdXrsTX85CUZUdQxTOGQ",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 41,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 24,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2021-02-09T02:40:54Z"
     },
     {
       "videoId": "dsRnOIOcePc",
@@ -2829,31 +2804,6 @@
       "publishedAt": "2020-08-04T11:47:02Z"
     },
     {
-      "videoId": "48HEUjzVEHQ",
-      "title": "How To Use AdMob Ads In Sketchware | latest 2020",
-      "description": "Hey guys, \nToday in this tutorial I am going to show you \nHow To Use AdMob Ads in Sketchware | latest 2020.\n\n\ud83d\udcccSUBSCRIBE It's free:- https://bit.ly/2YYp0ht\n\n\ud83d\udcb8 DONATE MONEY: https://bit.ly/3eGpAaJ\n\n--------------------------------------------------------------------------------\n\ud83c\udfac Related Tutorials:-\n1. How to make temple run game in Sketchware:- \nhttps://youtu.be/6Hu5jHHlhqU\n2. Login /Register activ",
-      "url": "https://www.youtube.com/watch?v=48HEUjzVEHQ",
-      "thumbnailUrl": "https://i.ytimg.com/vi/48HEUjzVEHQ/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "07:05",
-      "durationSeconds": 425,
-      "author": "Sketchware Expert",
-      "channelId": "UC-ftALv6BLXJu-z83EwbGCQ",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 41,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 24,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2020-06-14T07:30:10Z"
-    },
-    {
       "videoId": "NFYPVE1X37M",
       "title": "How To Create Admob Earning App In Sketchware.",
       "description": "PLEASE LIKE SHARE AND SUBSCRIBE.",
@@ -2979,6 +2929,31 @@
       "publishedAt": "2017-02-09T11:48:22Z"
     },
     {
+      "videoId": "lWdB8Ax5Exo",
+      "title": "\u0634\u0631\u062d \u0627\u0644\u062a\u062d\u0645\u064a\u0644 \u0645\u0646 WebView \u0641\u064a Sketchware Pro \ud83d\udd25 | \u062a\u062d\u0645\u064a\u0644 \u062f\u0627\u062e\u0644\u064a \u0648\u062e\u0627\u0631\u062c\u064a \u0628\u062f\u0648\u0646 \u0623\u062e\u0637\u0627\u0621",
+      "description": "\u0631\u0627\u0628\u0637 \u0627\u0644\u0627\u0643\u0648\u0627\u062f\n\n\n\nhttps://t.me/AliDevAccadimy/27\n\n\n\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0645\u0631\u062d\u0628\u0627 \u0628\u0643\u0645 \u0641\u064a \u062f\u0648\u0631\u0629 Sketchware Pro \u0645\u0646 \u0642\u0646\u0627\u0629 Ali Dev Academy.\n\n\u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u062f\u0648\u0631\u0629 \u063a\u0627\u062f\u064a \u0646\u062a\u0639\u0644\u0645\u0648 \u0643\u064a\u0641\u0627\u0634 \u0646\u0635\u0627\u064a\u0628\u0648 \u062a\u0637\u0628\u064a\u0642\u0627\u062a Android \u0628\u0637\u0631\u064a\u0642\u0629 \u0633\u0647\u0644\u0629 \u0648\u0628\u0633\u064a\u0637\u0629\u060c \u0628\u0627\u0633\u062a\u0639\u0645\u0627\u0644 \u0627\u0644\u0647\u0627\u062a\u0641 \u0623\u0648 \u0627\u0644\u062d\u0627\u0633\u0648\u0628\u060c \u0648\u0628\u062f\u0648\u0646 \u0627\u0644\u062d\u0627\u062c\u0629 \u0625\u0644\u0649 \u0643\u062a\u0627\u0628\u0629 \u0623\u0643\u0648\u0627\u062f \u0645\u0639\u0642\u062f\u0629 \u0645\u0646 \u0627\u0644\u0628\u062f\u0627\u064a\u0629.\n\n\u0627\u0644\u062f\u0648\u0631\u0629 \u0645\u0648\u062c\u0647\u0629 \u0644\u0644\u0645\u0628\u062a\u062f\u0626\u064a\u0646\u060c \u0648\u063a\u0627\u062f\u064a \u0646\u0645\u0634\u064a\u0648 \u0641\u064a\u0647\u0627 \u062e\u0637\u0648\u0629 \u0628\u062e\u0637\u0648\u0629\u060c \u0645\u0646 \u062a\u062b\u0628\u064a\u062a Sketchware Pro \u0648\u0627\u0644\u062a\u0639\u0631\u0641 \u0639\u0644\u0649 \u0627\u0644\u0648\u0627\u062c\u0647\u0629\u060c \u062d\u062a\u0649 \u0625\u0646\u0634\u0627\u0621 \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0628\u0633\u064a\u0637\u0629 \u0648\u062a\u062c\u0631\u0628",
+      "url": "https://www.youtube.com/watch?v=lWdB8Ax5Exo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/lWdB8Ax5Exo/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "03:37",
+      "durationSeconds": 217,
+      "author": "Ali Dev Academy",
+      "channelId": "UCm5e5SC6hEaQW3y8cV30C2A",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 40,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 24,
+        "relevance": 24,
+        "engagement": 7,
+        "language": -15
+      },
+      "publishedAt": "2026-10-20T21:58:11Z"
+    },
+    {
       "videoId": "b85yK63NAfg",
       "title": "\u0637\u0631\u064a\u0642\u0629 \u0631\u0628\u0637 \u062a\u0637\u0628\u064a\u0642\u0643 \u0628\u0640 Telegram API \u0641\u064a Sketchware Pro \ud83d\udd25\ud83d\udcf1",
       "description": "\u0631\u0627\u0628\u0637 \u062a\u062d\u0645\u064a\u0644 \u0627\u0644\u0645\u0634\u0631\u0648\u0639\n\nhttps://t.me/AliDevAccadimy/16\n\n\n\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645 \u0648\u0645\u0631\u062d\u0628\u0627 \u0628\u0643\u0645 \u0641\u064a \u062f\u0648\u0631\u0629 Sketchware Pro \u0645\u0646 \u0642\u0646\u0627\u0629 Ali Dev Academy.\n\n\u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u062f\u0648\u0631\u0629 \u063a\u0627\u062f\u064a \u0646\u062a\u0639\u0644\u0645\u0648 \u0643\u064a\u0641\u0627\u0634 \u0646\u0635\u0627\u064a\u0628\u0648 \u062a\u0637\u0628\u064a\u0642\u0627\u062a Android \u0628\u0637\u0631\u064a\u0642\u0629 \u0633\u0647\u0644\u0629 \u0648\u0628\u0633\u064a\u0637\u0629\u060c \u0628\u0627\u0633\u062a\u0639\u0645\u0627\u0644 \u0627\u0644\u0647\u0627\u062a\u0641 \u0623\u0648 \u0627\u0644\u062d\u0627\u0633\u0648\u0628\u060c \u0648\u0628\u062f\u0648\u0646 \u0627\u0644\u062d\u0627\u062c\u0629 \u0625\u0644\u0649 \u0643\u062a\u0627\u0628\u0629 \u0623\u0643\u0648\u0627\u062f \u0645\u0639\u0642\u062f\u0629 \u0645\u0646 \u0627\u0644\u0628\u062f\u0627\u064a\u0629.\n\n\u0627\u0644\u062f\u0648\u0631\u0629 \u0645\u0648\u062c\u0647\u0629 \u0644\u0644\u0645\u0628\u062a\u062f\u0626\u064a\u0646\u060c \u0648\u063a\u0627\u062f\u064a \u0646\u0645\u0634\u064a\u0648 \u0641\u064a\u0647\u0627 \u062e\u0637\u0648\u0629 \u0628\u062e\u0637\u0648\u0629\u060c \u0645\u0646 \u062a\u062b\u0628\u064a\u062a Sketchware Pro \u0648\u0627\u0644\u062a\u0639\u0631\u0641 \u0639\u0644\u0649 \u0627\u0644\u0648\u0627\u062c\u0647\u0629\u060c \u062d\u062a\u0649 \u0625\u0646\u0634\u0627\u0621 \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0628\u0633\u064a\u0637\u0629 \u0648",
@@ -3027,6 +3002,56 @@
         "language": 0
       },
       "publishedAt": "2025-11-04T14:45:08Z"
+    },
+    {
+      "videoId": "mG_ZXGgdn4Q",
+      "title": "Particle animation using in floating window sketchware tutorial",
+      "description": "how to make particle animation in sketchware tutorial\nfloating use particle \nhttps://t.me/c/1504855936/16508\n\nproject - https://drive.google.com/file/d/10NIvuY9BBAC9z9rqok16ZXiBoANZvh8Q/view?usp=drivesdk\n\nBrother, if you are taking the project, give a like to the video \u2764\ufe0f\n\nhow to add particle in floating. \n\nblock link - \nhttps://drive.google.com/file/d/10KFs3jl5XqTs-kPMFfQWdl4e-9HIPI3E/view?usp=dr",
+      "url": "https://www.youtube.com/watch?v=mG_ZXGgdn4Q",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mG_ZXGgdn4Q/hqdefault.jpg",
+      "type": "video",
+      "filter": "advanced",
+      "duration": "07:48",
+      "durationSeconds": 468,
+      "author": "ANDROID SKETCHWARE MASTER",
+      "channelId": "UCFINjunyJF043GLxSvqXMAw",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 40,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 8,
+        "relevance": 24,
+        "engagement": 23,
+        "language": -15
+      },
+      "publishedAt": "2024-07-05T05:34:40Z"
+    },
+    {
+      "videoId": "AjbYBXJ5gSI",
+      "title": "Step-by-Step Guide: Creating a Custom Loading Dialog in Sketchware Pro",
+      "description": "Welcome to our step-by-step guide on how to create a custom loading dialog in Sketchware Pro. If you're new to Sketchware Pro or just looking to enhance your app design skills, this tutorial is perfect for you!\n\nA loading dialog is an essential feature in any app that displays a progress indicator while information is being loaded or processed. With Sketchware Pro, you can easily create a customiz",
+      "url": "https://www.youtube.com/watch?v=AjbYBXJ5gSI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/AjbYBXJ5gSI/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "07:28",
+      "durationSeconds": 448,
+      "author": "Celora",
+      "channelId": "UC8B1KTnM6FmG0DQA5WBJ1aw",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 40,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 8,
+        "relevance": 18,
+        "engagement": 14,
+        "language": 0
+      },
+      "publishedAt": "2024-01-10T01:28:39Z"
     },
     {
       "videoId": "CjPToU_mvkU",
@@ -3079,31 +3104,6 @@
       "publishedAt": "2023-05-08T21:25:38Z"
     },
     {
-      "videoId": "F919crWg1e0",
-      "title": "Switch On/Off Control Firebase Realtime Database | #sketchware #firebase #tutorial",
-      "description": "",
-      "url": "https://www.youtube.com/watch?v=F919crWg1e0",
-      "thumbnailUrl": "https://i.ytimg.com/vi/F919crWg1e0/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "08:45",
-      "durationSeconds": 525,
-      "author": "MrSketchupMedia",
-      "channelId": "UCihSzkV7rxi1TReutJABc0A",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 40,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 4,
-        "relevance": 24,
-        "engagement": 12,
-        "language": 0
-      },
-      "publishedAt": "2023-03-25T04:35:37Z"
-    },
-    {
       "videoId": "pT3Zm-fiP5A",
       "title": "Firebase setup tutorial ||sketchware ||English",
       "description": "Hi guys welcome to my channel ! subscribe channel guys for more videos & if you have any issue regarding ads you can contact us telegram link is given below \n \nIn this video my using sketchware version V6.4.0-rc01\n\nimport code is in telegram channel you can get it over there  link is given below\n\nprojectstore app link :\nhttps://play.google.com/store/apps/details?id=com.projectstore.sdm\n\njoin my te",
@@ -3129,6 +3129,31 @@
       "publishedAt": "2022-07-17T16:06:29Z"
     },
     {
+      "videoId": "y-Ebt5sWxi8",
+      "title": "Firebase Sketchware Full Settings Tutorial 2022 - by ddr hackers - #firebase #settings",
+      "description": "FireBase Sketchware Full Settings Tutorial 2022 - App id - Project Id - Api Key - Storage URL\n\n|Please Subscribe our channel and press the bell icon for more videos|\n\n|Hi Gyz my name is AZAN HAIDER and i am the owner of this channel. I upload this video because Some of the sketchware users have not know firebase settings, So they can,t import login system or Can,t make a simple social media app in",
+      "url": "https://www.youtube.com/watch?v=y-Ebt5sWxi8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/y-Ebt5sWxi8/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "09:29",
+      "durationSeconds": 569,
+      "author": "ddr hackers",
+      "channelId": "UCG6lACjYJuoh48tN8BWWefg",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 40,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 4,
+        "relevance": 24,
+        "engagement": 12,
+        "language": 0
+      },
+      "publishedAt": "2022-01-01T19:53:50Z"
+    },
+    {
       "videoId": "s1z2k43tZdk",
       "title": "Sketchware Max Setup Tutorial 2026 | Complete Guide Hindi",
       "description": "\ud83d\ude80 Sketchware Pro Max Setup \u0915\u0948\u0938\u0947 \u0915\u0930\u0947\u0902 \ud83d\udd25 | Java 24 Support + Sketchware Hub Login | Full Setup Hindi\n\n\nHello Everyone! \u2764\ufe0f \u0938\u094d\u0935\u093e\u0917\u0924 \u0939\u0948 \u0906\u092a\u0915\u0947 \u0905\u092a\u0928\u0947 \u091a\u0948\u0928\u0932 KUNAL X DEVELOPER OFFICIAL \u092a\u0930\u0964\n\n\u0907\u0938 \u0935\u0940\u0921\u093f\u092f\u094b \u092e\u0947\u0902 \u0939\u092e \u0938\u0940\u0916\u0947\u0902\u0917\u0947 \u0915\u093f Sketchware Pro Max \u0915\u094b \u0905\u092a\u0928\u0947 Android \u092b\u094b\u0928 \u092e\u0947\u0902 \u092a\u0942\u0930\u0940 \u0924\u0930\u0939 Setup \u0915\u0948\u0938\u0947 \u0915\u0930\u0947\u0902\u0964 \u0938\u093e\u0925 \u0939\u0940 Compiler Manager \u092e\u0947\u0902 Java 24 \u0938\u092a\u094b\u0930\u094d\u091f, Sketchware Hub Login \u0914\u0930 Project Build Settings \u0915\u0947 \u092c\u093e\u0930\u0947 \u092e\u0947\u0902 \u092d\u0940 \u091c\u093e\u0928\u0947\u0902\u0917\u0947\u0964\n\n\n\u0905\u0917\u0930 \u0906\u092a \u0905\u092a",
@@ -3152,6 +3177,31 @@
         "language": -15
       },
       "publishedAt": "2026-10-18T16:52:44Z"
+    },
+    {
+      "videoId": "kzE6MBnWxug",
+      "title": "How to run Web view Sketchware project",
+      "description": "#tools",
+      "url": "https://www.youtube.com/watch?v=kzE6MBnWxug",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kzE6MBnWxug/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "02:09",
+      "durationSeconds": 129,
+      "author": "Sketchware tutorials",
+      "channelId": "UCok-ta4NNQDycpAJ91GFxTA",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 39,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 18,
+        "relevance": 18,
+        "engagement": 3,
+        "language": 0
+      },
+      "publishedAt": "2026-07-20T12:46:27Z"
     },
     {
       "videoId": "YfJmkddu5sU",
@@ -3454,6 +3504,31 @@
       "publishedAt": "2018-04-13T10:09:40Z"
     },
     {
+      "videoId": "sVloiLtgxP8",
+      "title": "CREATE A PREMIUM WALLET UI IN SKETCHWARE PRO | FULL TUTORIAL",
+      "description": "CREATE A PREMIUM WALLET UI IN SKETCHWARE PRO | FULL TUTORIAL\n\nIn this tutorial, we'll design a clean, modern and professional Wallet UI for an Earning App using Sketchware Pro. \ud83d\udc99\n\n\ud83d\udcf2 Connect With Us:\n\n\ud83d\udcf8 Instagram: https://instagram.com/trincodes\n\n\ud83d\udce2 Telegram: https://t.me/+SIZlHc4IV6g4NGRl\n\n\ud83d\udc4d Like | Share | Subscribe to Trin Codes for more coding tutorials!\n\n\nSappheiros - Embrace is under a Creative",
+      "url": "https://www.youtube.com/watch?v=sVloiLtgxP8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/sVloiLtgxP8/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "1:00:05",
+      "durationSeconds": 3605,
+      "author": "Trin Codes",
+      "channelId": "UCteAGJ12jjGErV1tJ5c_sKg",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 38,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 35,
+        "relevance": 18,
+        "engagement": 0,
+        "language": -15
+      },
+      "publishedAt": "2026-12-24T04:06:31Z"
+    },
+    {
       "videoId": "Xfq9aI_b2Ks",
       "title": "Create a Premium Earning App Home Page in Sketchware Pro \ud83d\udd25 | WinMint UI Design",
       "description": "\ud83d\udd25 Create a Premium Earning App Home Page in Sketchware Pro!\n\nIn this video, I'm designing a modern, clean and professional earning app home page UI for my project WinMint using Sketchware Pro. \ud83d\ude80\n\nIf you're interested in Sketchware Pro tutorials, Android app development, earning app UI design, and modern mobile app interfaces, this video is for you!\n\n\u2728 WHAT'S INCLUDED IN THIS UI?\n\n\u2705 Premium WinMint",
@@ -3529,17 +3604,17 @@
       "publishedAt": "2026-08-16T18:26:11Z"
     },
     {
-      "videoId": "9yZL3Rsm6Rs",
-      "title": "Sketchware Tutorial: Create a Simple Calendar App Easily [Drag & Drop]\u201d",
-      "description": "Learn how to create a simple calendar app using Sketchware in just a few minutes! \nThis beginner-friendly tutorial shows you step by step how to use Sketchware\u2019s drag-and-drop interface to build your first app without any coding. \n\nWhether you are new to app development or just exploring Sketchware, this video will help you understand the basics and get started quickly. \n\n\u2705 No coding experience ne",
-      "url": "https://www.youtube.com/watch?v=9yZL3Rsm6Rs",
-      "thumbnailUrl": "https://i.ytimg.com/vi/9yZL3Rsm6Rs/hqdefault.jpg",
+      "videoId": "xncjOnUQwBc",
+      "title": "\u0627\u062d\u062a\u0631\u0627\u0641 \u062a\u0635\u0645\u064a\u0645 Sketchware Pro \u0628\u062e\u0637\u0648\u0627\u062a \u0628\u0633\u064a\u0637\u0629! \ud83d\ude80",
+      "description": "\u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0633\u062a\u062a\u0639\u0644\u0645 \u0643\u064a\u0641\u064a\u0629 \u062a\u062d\u0648\u064a\u0644 \u0623\u064a \u062a\u0635\u0645\u064a\u0645 \u0625\u0644\u0649 \u062a\u0637\u0628\u064a\u0642 \u0627\u062d\u062a\u0631\u0627\u0641\u064a \u062f\u0627\u062e\u0644 \u0628\u0631\u0646\u0627\u0645\u062c Sketchware Pro \u0628\u062e\u0637\u0648\u0627\u062a \u0628\u0633\u064a\u0637\u0629 \u0648\u0648\u0627\u0636\u062d\u0629\u060c \u0645\u0645\u0627 \u064a\u0633\u0627\u0639\u062f\u0643 \u0639\u0644\u0649 \u062a\u062d\u0633\u064a\u0646 \u0648\u0627\u062c\u0647\u0629 \u062a\u0637\u0628\u064a\u0642\u0643 \u0648\u062c\u0639\u0644\u0647\u0627 \u0623\u0643\u062b\u0631 \u062c\u0627\u0630\u0628\u064a\u0629 \u0644\u0644\u0645\u0633\u062a\u062e\u062f\u0645\u064a\u0646 \u062f\u0648\u0646 \u0623\u064a \u062a\u0639\u0642\u064a\u062f.\n\u200b\ud83d\udce5 \u0627\u0644\u062a\u062d\u0645\u064a\u0644:\nhttps://kimoandroid15.blogspot.com/2026/07/sketchware-pro.html\n\u200b\ud83d\udcf2 \u062a\u0648\u0627\u0635\u0644 \u0645\u0639\u064a:\n\u062a\u064a\u0644\u064a\u062c\u0631\u0627\u0645: [https://t.me/kimoAndroid2]\n\u064a\u0648\u062a\u064a\u0648\u0628: [https://www.youtube.com/@Kimo_El_Hakem]\n\u0625\u0646\u0633\u062a\u062c\u0631\u0627\u0645: [https://www.instagram.com/",
+      "url": "https://www.youtube.com/watch?v=xncjOnUQwBc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/xncjOnUQwBc/hqdefault.jpg",
       "type": "video",
       "filter": "beginner",
-      "duration": "02:06",
-      "durationSeconds": 126,
-      "author": "MKLAB Corporation",
-      "channelId": "UCPiaCx4mbNqDqgY7sAnN0oQ",
+      "duration": "19:51",
+      "durationSeconds": 1191,
+      "author": "\u0643\u064a\u0645\u0648 \u0627\u0646\u062f\u0631\u0648\u064a\u062f",
+      "channelId": "UCxY4gpAiV4DJyPtcqwYWA0g",
       "isTrustedChannel": false,
       "sourceType": "youtube_indexed",
       "discoveryMethod": "keyword_search",
@@ -3548,10 +3623,35 @@
         "trusted": 0,
         "recency": 18,
         "relevance": 18,
-        "engagement": 2,
-        "language": 0
+        "engagement": 17,
+        "language": -15
       },
-      "publishedAt": "2026-02-21T23:00:20Z"
+      "publishedAt": "2026-07-25T09:31:41Z"
+    },
+    {
+      "videoId": "Fcns2gjHoy0",
+      "title": "\ud83d\udd25 Sketchware Panel UI Design Tutorial (Part 1) | Beginner Friendly Panel Design",
+      "description": "\ud83d\udd25 Sketchware Panel UI Design Tutorial (Part 1) | Beginner Friendly Panel Design\n\nIn this video, I show how to create a clean and modern Panel UI design using Sketchware step by step. This is Part 1 of the full series, perfect for beginners who want to learn Android app panel layout and UI design easily.\n\nSketchware Pro\nhttps://t.me/skehware\n\n\u2705 Sketchware Panel UI Design (Part 1)\n\u2705 Beginner Friendl",
+      "url": "https://www.youtube.com/watch?v=Fcns2gjHoy0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Fcns2gjHoy0/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "18:58",
+      "durationSeconds": 1138,
+      "author": "SOHEL RRR",
+      "channelId": "UCQjWgJI_C9BhmrhZy48exjg",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 38,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 18,
+        "relevance": 18,
+        "engagement": 17,
+        "language": -15
+      },
+      "publishedAt": "2026-02-13T13:50:56Z"
     },
     {
       "videoId": "jFNlFgcAok4",
@@ -3577,6 +3677,31 @@
         "language": 0
       },
       "publishedAt": "2024-01-06T18:19:31Z"
+    },
+    {
+      "videoId": "IhMNWt580Nw",
+      "title": "Automatic Playstore In-app update - sketchware pro",
+      "description": "Playstore In App Update Sketchware pro - Automatic In app update\nimplemention of app update dialog from Google play store in sketchware pro.\nhow it looks : https://youtu.be/IhMNWt580Nw please subscribe\n\nproject : https://play.google.com/store/apps/details?id=com.damylola.sk\n\njoin us : https://chat.whatsapp.com/Ge7SUTPcBXkDOgvE18cKHk\nTELEGRAM : t.me/deftclicksapp\nt.me/sketchlycommunity\n\nDEVELOPER T",
+      "url": "https://www.youtube.com/watch?v=IhMNWt580Nw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/IhMNWt580Nw/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "02:45",
+      "durationSeconds": 165,
+      "author": "Sketchly",
+      "channelId": "UC8o5bxRubsDb-DaOmnQyAFg",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 38,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 4,
+        "relevance": 24,
+        "engagement": 10,
+        "language": 0
+      },
+      "publishedAt": "2022-05-18T13:29:02Z"
     },
     {
       "videoId": "CnYZAqBkPh0",
@@ -3629,56 +3754,6 @@
       "publishedAt": "2021-11-14T15:35:58Z"
     },
     {
-      "videoId": "RiJDwAXdCys",
-      "title": "Create a local web server in sketchware pro",
-      "description": "Simple local web server using sketchware pro\n#programmz\n#alex\n#sketchware \nLink to my blog : https://programmz.site/create-a-local-web-server-in-sketchware-pro/\nFacebook :https://www.facebook.com/Programmz-100352839134047/\n\nThank you for watching\nPlease Subscribe and like the video",
-      "url": "https://www.youtube.com/watch?v=RiJDwAXdCys",
-      "thumbnailUrl": "https://i.ytimg.com/vi/RiJDwAXdCys/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "07:44",
-      "durationSeconds": 464,
-      "author": "CoderzBlog",
-      "channelId": "UCoW-LOiuDgrDo192GbU8wsw",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 38,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 20,
-        "language": 0
-      },
-      "publishedAt": "2021-11-11T13:58:24Z"
-    },
-    {
-      "videoId": "zI1m2PhkZDs",
-      "title": "Text Share Button in Sketchware App(Tutorial) @sketchwareappmaker8819",
-      "description": "We learn from this video how to Share Text to another app from Sketchware app\n\n\nPlease subscribe my channel for more video\n\nLike and share this video\n\n\nTo get code join our official telegram channel\nLink \ud83d\udc49 https://t.me/Sketchware_App_help\n\nSearch key : #sharetext\n\n\nTo Download Sketchware Project Store\nLink\ud83d\udc49 http://fumacrom.com/2kI1L\n\nTo Download Sketchware App\nLink\ud83d\udc49 http://fumacrom.com/23laf\n\nTo D",
-      "url": "https://www.youtube.com/watch?v=zI1m2PhkZDs",
-      "thumbnailUrl": "https://i.ytimg.com/vi/zI1m2PhkZDs/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "09:18",
-      "durationSeconds": 558,
-      "author": "Sketchware App Maker",
-      "channelId": "UCqh7_SEO3S-019tQM2BbwvA",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 38,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 20,
-        "language": 0
-      },
-      "publishedAt": "2021-10-10T06:35:51Z"
-    },
-    {
       "videoId": "UjrLu62Fk4A",
       "title": "How to parse JSON file from assets and show in ListView in SketchWare Pro",
       "description": "How to parse JSON file from assets and show in ListView in SketchWare Pro\n\nDownload Sketchware Pro:-\nhttps://drive.google.com/file/d/1nznBeez4z8KDQG3Ci1PH268Nl96ImAFh/view?usp=sharing",
@@ -3704,15 +3779,15 @@
       "publishedAt": "2021-09-25T13:02:12Z"
     },
     {
-      "videoId": "7hV-KcemCXM",
-      "title": "Set EditText Material in sketchware Tutorial",
-      "description": "In this video we learn about set Edittext Materials\n\nCode use : \n\ntry{ (( com.google.android.material.textfield.TextInputLayout )_edit.getParent().getParent()).setError(_e);\n _edit.addTextChangedListener(new TextWatcher() { \n@Override public void onTextChanged(CharSequence arg0, int arg1, int arg2, int arg3) { }\n @Override public void beforeTextChanged(CharSequence arg0, int arg1, int arg2, int ar",
-      "url": "https://www.youtube.com/watch?v=7hV-KcemCXM",
-      "thumbnailUrl": "https://i.ytimg.com/vi/7hV-KcemCXM/hqdefault.jpg",
+      "videoId": "sOOBd9WMjGo",
+      "title": "Make your own Notepad in sketchware Tutorial",
+      "description": "In this video you can learn How to make notepad app by sketchware app.\n\nTo more video and code join our official telegram channel\n\nlink : https://t.me/Sketchware_App_help\n\nTelegram search key\n#notepad\n\n\nHow to Join Our Telegram Channel\n\n\ud83d\udc49https://youtu.be/Bix5VEdyM0E",
+      "url": "https://www.youtube.com/watch?v=sOOBd9WMjGo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/sOOBd9WMjGo/hqdefault.jpg",
       "type": "video",
       "filter": "beginner",
-      "duration": "25:57",
-      "durationSeconds": 1557,
+      "duration": "25:53",
+      "durationSeconds": 1553,
       "author": "Sketchware App Maker",
       "channelId": "UCqh7_SEO3S-019tQM2BbwvA",
       "isTrustedChannel": false,
@@ -3726,7 +3801,7 @@
         "engagement": 20,
         "language": 0
       },
-      "publishedAt": "2021-04-30T17:04:35Z"
+      "publishedAt": "2021-04-18T17:15:07Z"
     },
     {
       "videoId": "JIg5ClCyRCQ",
@@ -4029,31 +4104,6 @@
       "publishedAt": "2022-05-05T16:48:39Z"
     },
     {
-      "videoId": "kzE6MBnWxug",
-      "title": "How to run Web view Sketchware project",
-      "description": "#tools",
-      "url": "https://www.youtube.com/watch?v=kzE6MBnWxug",
-      "thumbnailUrl": "https://i.ytimg.com/vi/kzE6MBnWxug/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "02:09",
-      "durationSeconds": 129,
-      "author": "Sketchware tutorials",
-      "channelId": "UCok-ta4NNQDycpAJ91GFxTA",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 36,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 18,
-        "relevance": 18,
-        "engagement": 0,
-        "language": 0
-      },
-      "publishedAt": "2026-07-20T12:46:27Z"
-    },
-    {
       "videoId": "4okFLCLlpF0",
       "title": "Sketchware WebView Tutorial | Open Website in App | Developer Sarthi #5",
       "description": "Welcome to Part 5 of my Sketchware tutorial series.\n\nIn this video, you will learn how to use WebView in Sketchware to open websites inside your Android app.\n\n\u2705 Beginner Friendly\n\u2705 Easy Step-by-Step Tutorial\n\u2705 Learn WebView Basics\n\u2705 Build Browser-Type Apps in Sketchware\n\nWatch till the end and learn how to load websites smoothly inside your app.\n\n\ud83d\udc4d Like the video\n\ud83d\udd14 Subscribe for more Sketchware tu",
@@ -4104,15 +4154,65 @@
       "publishedAt": "2026-03-02T08:12:20Z"
     },
     {
-      "videoId": "TsgapoYmxtw",
-      "title": "Toasty Toast Library - Sketchware Pro Tutorial",
-      "description": "Learn how to create cool and informative pop-up messages in your Sketchware Pro apps with the Toasty library!\n\nThis tutorial will guide you through:\n- Adding the Toasty library to your Sketchware project.\n- Using Toasty's methods to display different types of toast messages, like info, success, error, and more.\n\nBy the end of this tutorial, you'll be a Toasty master!  Your Sketchware apps will be ",
-      "url": "https://www.youtube.com/watch?v=TsgapoYmxtw",
-      "thumbnailUrl": "https://i.ytimg.com/vi/TsgapoYmxtw/hqdefault.jpg",
+      "videoId": "E5LgocrE1Pc",
+      "title": "How to Add Particle Animation in Sketchware Pro | ParticleView Tutorial | No-Code Android UI Effect",
+      "description": "How to Add Particle Animation in Sketchware Pro | ParticleView Tutorial | No-Code Android UI Effect\n\n\n\ud83d\ude80 **Create Stunning Particle Animation in Sketchware Pro**\nIn this tutorial, you'll learn how to add beautiful **Particle Effects** using `master.particle.lumi.ParticleView` \u2014 all without writing a single line of Java code! \ud83c\udfa8\n\nThis effect is perfect for login screens, splash pages, and game menus.",
+      "url": "https://www.youtube.com/watch?v=E5LgocrE1Pc",
+      "thumbnailUrl": "https://i.ytimg.com/vi/E5LgocrE1Pc/hqdefault.jpg",
+      "type": "video",
+      "filter": "advanced",
+      "duration": "05:19",
+      "durationSeconds": 319,
+      "author": "ANDROID SKETCHWARE MASTER",
+      "channelId": "UCFINjunyJF043GLxSvqXMAw",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 36,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 13,
+        "relevance": 18,
+        "engagement": 20,
+        "language": -15
+      },
+      "publishedAt": "2025-08-26T02:53:44Z"
+    },
+    {
+      "videoId": "kft6vTWIINg",
+      "title": "How to create Progress Dialog with Sketchware",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=kft6vTWIINg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/kft6vTWIINg/hqdefault.jpg",
       "type": "video",
       "filter": "beginner",
-      "duration": "04:52",
-      "durationSeconds": 292,
+      "duration": "02:33",
+      "durationSeconds": 153,
+      "author": "SK Prem SketchWare",
+      "channelId": "UCZvF4jIGeKxHOCeHn9pcEkQ",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 36,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 13,
+        "relevance": 18,
+        "engagement": 5,
+        "language": 0
+      },
+      "publishedAt": "2025-04-25T12:19:41Z"
+    },
+    {
+      "videoId": "JLYyghzmo7E",
+      "title": "Custom Alert & Progress Dialogs in Sketchware Pro (Step-by-Step Tutorial)",
+      "description": "Learn how to create and display custom alert dialogs and progress dialogs in Sketchware Pro in this comprehensive tutorial! We'll guide you through the process step-by-step, making it easy to implement these essential UI elements in your Android app projects. Using relevant keywords like \"Sketchware Pro,\" \"custom alert dialog,\" and \"progress dialog\" at the beginning ensures that viewers searching ",
+      "url": "https://www.youtube.com/watch?v=JLYyghzmo7E",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JLYyghzmo7E/hqdefault.jpg",
+      "type": "video",
+      "filter": "advanced",
+      "duration": "19:44",
+      "durationSeconds": 1184,
       "author": "Celora",
       "channelId": "UC8B1KTnM6FmG0DQA5WBJ1aw",
       "isTrustedChannel": false,
@@ -4126,7 +4226,32 @@
         "engagement": 10,
         "language": 0
       },
-      "publishedAt": "2024-04-13T09:11:22Z"
+      "publishedAt": "2024-12-23T11:30:10Z"
+    },
+    {
+      "videoId": "giD6lIrNIgA",
+      "title": "Full Secure Security in Firebase Database Rules for Sketchware Pro",
+      "description": "In this video, I'm going to show you the secret to full secure security in Firebase Database Rules for Sketchware Pro. By following this simple step-by-step guide, you'll be able to make your Firebase rules secure and prevent unauthorized access to your data.\n\nIf you're using Firebase Database Rules to protect your Sketchware project data, then this video is for you. By following my simple guide, ",
+      "url": "https://www.youtube.com/watch?v=giD6lIrNIgA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/giD6lIrNIgA/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "05:36",
+      "durationSeconds": 336,
+      "author": "SketchPro",
+      "channelId": "UCYmu0zRcWvNhAuF3JEvZvJw",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 36,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 4,
+        "relevance": 30,
+        "engagement": 17,
+        "language": -15
+      },
+      "publishedAt": "2023-12-21T23:30:10Z"
     },
     {
       "videoId": "nkZthgqKjXw",
@@ -4354,6 +4479,31 @@
       "publishedAt": "2022-02-26T09:11:59Z"
     },
     {
+      "videoId": "ZV12HTRr64o",
+      "title": "Notes Plus Sketchware Project, With Admob Ads | Free Download | Sketchware Pro, Prince Roni",
+      "description": "Notes Plus Sketchware Project With Admob Ads | Free Download | Sketchware Pro | Prince Roni\n\nCodes 4 Android \u2b07\ufe0f https://play.google.com/store/apps/details?id=com.codes4androidv2",
+      "url": "https://www.youtube.com/watch?v=ZV12HTRr64o",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ZV12HTRr64o/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "04:26",
+      "durationSeconds": 266,
+      "author": "Prince Roni",
+      "channelId": "UCoZeyVduZMCPMwwtYZtgzOQ",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 36,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 0,
+        "relevance": 24,
+        "engagement": 12,
+        "language": 0
+      },
+      "publishedAt": "2021-10-09T11:58:29Z"
+    },
+    {
       "videoId": "u_HsqYXhBWk",
       "title": "CODEHIVE API IN SKETCHWARE PRO",
       "description": "please like, share and subscribe to my channel \n\njoin my telegram group for more information and .swb\nhttps://t.me/skeeterstudios\n\ncodehive is available in the group \n\ndisclaimer,\u00a0 all codes been displayed by codehive \n\nSketchware Firebase\nsketchware apps \nsketchware project \nsketchware pro Earning apps \nspin app spin & earn spin and earn app sketchware pro app \nsketchware pro blocks \nsketchware p",
@@ -4504,6 +4654,56 @@
       "publishedAt": "2020-01-26T02:05:12Z"
     },
     {
+      "videoId": "Z9IzoVoCFFY",
+      "title": "How to make a sketchware app hide Itself!",
+      "description": "PackageManager p = getPackageManager();\np.setComponentEnabledSetting(getComponentName(),\nPackageManager.COMPONENT_ENABLED_STATE_DISABLED,\nPackageManager.DONT_KILL_APP);",
+      "url": "https://www.youtube.com/watch?v=Z9IzoVoCFFY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Z9IzoVoCFFY/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "01:53",
+      "durationSeconds": 113,
+      "author": "ItsNotTime",
+      "channelId": "UCCzCcyybiaiKHeQc85WycHw",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 35,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 13,
+        "relevance": 12,
+        "engagement": 10,
+        "language": 0
+      },
+      "publishedAt": "2025-09-17T22:56:06Z"
+    },
+    {
+      "videoId": "uT3kN0n81lI",
+      "title": "Master Arrays.xml in Sketchware | Use with Spinner, ListView, RecyclerView & GridView\"",
+      "description": "Welcome to this comprehensive tutorial on using **arrays.xml** in Sketchware! In this video, you'll learn how to create and use arrays.xml to manage data efficiently and apply it for **Spinner**, **ListView**, **RecyclerView**, and **GridView** components in your Sketchware projects.  \n\nThis tutorial is perfect for both beginners and advanced Sketchware users who want to take their Android app dev",
+      "url": "https://www.youtube.com/watch?v=uT3kN0n81lI",
+      "thumbnailUrl": "https://i.ytimg.com/vi/uT3kN0n81lI/hqdefault.jpg",
+      "type": "video",
+      "filter": "advanced",
+      "duration": "07:48",
+      "durationSeconds": 468,
+      "author": "abzero",
+      "channelId": "UClMIEfmBaM5SlWMeZWts3aA",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 35,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 8,
+        "relevance": 18,
+        "engagement": 9,
+        "language": 0
+      },
+      "publishedAt": "2024-12-10T09:32:11Z"
+    },
+    {
       "videoId": "i_twRIrIXv0",
       "title": "Sketchware Making Custom Dialog Java Code Open Source Developing #sketchwareappdevelopment",
       "description": "Sketchware Making Custom Dialog Java Code Open Source Developing #sketchwareappdevelopment\n\n\n#viralvideo #sketchware #sketchwarevideos\n\n\nall codes used in video codes link\nhttps://nexusexperienceos.blogspot.com/2024/06/how-to-make-custom-dialog.html\n\nproject link \nhttps://web.sketchub.in/p/26078",
@@ -4552,6 +4752,31 @@
         "language": 0
       },
       "publishedAt": "2022-12-30T14:53:06Z"
+    },
+    {
+      "videoId": "UjPmwiMaTZQ",
+      "title": "tutorials - Upi payment gateway in sketchware pro",
+      "description": "Upi payment gateway in sketchware pro with swb project \n\ntelegram : t.me/deftclicksapp\nt.me/sketchlycommunity\n\nDeveloper tools : https://t.me/deftclicksapp/249\n\n\nproject swb : https://t.me/deftclicksapp/286\n\n\nWhatsApp : https://chat.whatsapp.com/Ge7SUTPcBXkDOgvE18cKHk\n\n#sketchware\n#sketchwarepro\n#sketchwarerevolution",
+      "url": "https://www.youtube.com/watch?v=UjPmwiMaTZQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/UjPmwiMaTZQ/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "06:21",
+      "durationSeconds": 381,
+      "author": "Sketchly",
+      "channelId": "UC8o5bxRubsDb-DaOmnQyAFg",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 35,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 0,
+        "relevance": 18,
+        "engagement": 17,
+        "language": 0
+      },
+      "publishedAt": "2021-09-12T11:11:27Z"
     },
     {
       "videoId": "jIadYp4IwHU",
@@ -4654,6 +4879,31 @@
       "publishedAt": "2021-06-07T07:13:05Z"
     },
     {
+      "videoId": "2Xb9JsXdPJA",
+      "title": "Desktop Mode in WebView | Sketchware Pro | Deaf ISL Tutorial |",
+      "description": "Website Desktop.swb download \ud83d\udc49\ud83d\udc47\nhttps://drive.google.com/file/d/1ZU52Ri4cFF-42V8XlqbOJPqtxpi07ec1/view?usp=sharing\n\nSketchware pro full details ISL technical\n\n\nYouTube --- \ud83d\udc49New Sketchware Pro 2022 and .swb Download  \ud83d\udc47\nhttps://youtu.be/5u3AIBTZ_t8\n\n\nYouTube --- \ud83d\udc49 Download Sketchware Pro Apk Latest Version and Sign Apk with Release Key | Deaf ISL Tutorial | \ud83d\udc47\nhttps://youtu.be/dU1R0Pcv0dw",
+      "url": "https://www.youtube.com/watch?v=2Xb9JsXdPJA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2Xb9JsXdPJA/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "05:09",
+      "durationSeconds": 309,
+      "author": "Chetan - ISL",
+      "channelId": "UCh_-kOmCioya8g8OtHNh6mQ",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 35,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 0,
+        "relevance": 18,
+        "engagement": 17,
+        "language": 0
+      },
+      "publishedAt": "2021-06-05T15:36:57Z"
+    },
+    {
       "videoId": "Hv489P8v2eo",
       "title": "Url link webview with app in Sketchware Pro | Part - 1 | Deaf ISL Tutorial |",
       "description": "Website app.swb download \ud83d\udc49\ud83d\udc47\nhttps://drive.google.com/file/d/18u9EibYMS74aKoeM-VndWpZCE09oXo3n/view?usp=sharing\n\n\nSketchware pro full details ISL technical\n\n\nYouTube --- \ud83d\udc49New Sketchware Pro 2022 and .Swb Download  \ud83d\udc47\nhttps://youtu.be/5u3AIBTZ_t8\n\n\nYouTube --- \ud83d\udc49 Download Sketchware Pro Apk Latest Version and Sign Apk with Release Key | Deaf ISL Tutorial | \ud83d\udc47\nhttps://youtu.be/dU1R0Pcv0dw",
@@ -4704,6 +4954,31 @@
       "publishedAt": "2021-05-12T19:35:02Z"
     },
     {
+      "videoId": "Yz8WnnB0Q1I",
+      "title": "How to make a Bitly shortener App using sketchware and sketchware pro",
+      "description": "\u2022Join our telegram group and ask us any questions for help ;\nhttps://t.me/joinchat/UO8eyBnATDqLRnNXf68hjw\n\n/-Subscribe \u2764\u2764\nhttps://www.youtube.com/channel/UCS3rCR10_jFy6TnWnqf3JWA?sub_confirmation=1\n\n\u2022Check out the sketchware playlist with all sketchware tutorials,\nhttps://youtube.com/playlist?list=PLtzRLethYQCYElVeT30LEcWIIQ7i5M8ZR\n\n\u2022Visit our sketchware tutorials blog\nhttps://sketchwarefultutoria",
+      "url": "https://www.youtube.com/watch?v=Yz8WnnB0Q1I",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Yz8WnnB0Q1I/hqdefault.jpg",
+      "type": "video",
+      "filter": "beginner",
+      "duration": "06:46",
+      "durationSeconds": 406,
+      "author": "DuoEdge Studios",
+      "channelId": "UCS3rCR10_jFy6TnWnqf3JWA",
+      "isTrustedChannel": false,
+      "sourceType": "youtube_indexed",
+      "discoveryMethod": "keyword_search",
+      "score": 35,
+      "scoreBreakdown": {
+        "trusted": 0,
+        "recency": 0,
+        "relevance": 18,
+        "engagement": 17,
+        "language": 0
+      },
+      "publishedAt": "2021-02-26T21:10:08Z"
+    },
+    {
       "videoId": "OybXTuaOYFE",
       "title": "How to import blocks file in sketchware pro with json??",
       "description": "MeowButtomNavigation block\ndrive link\nhttps://drive.google.com/file/d/17YpwyvwLtpBWLzTFx-lP7NlHc6VdJ2IZ/view?usp=drivesdk\n\nicedrive link\n\nhttps://icedrive.net/0/cdEoxZWsKA",
@@ -4727,281 +5002,6 @@
         "language": 0
       },
       "publishedAt": "2021-01-12T14:46:06Z"
-    },
-    {
-      "videoId": "QXm0yWDEqgU",
-      "title": "Sketchware Pro Tutorial: Intent and Deep Link",
-      "description": "Resources:\n\nIntent Filter:\n\nhttps://developer.android.com/reference/android/content/Intent\n\nCode:\n\nhttps://pastefy.ga/K9j8xyki\n\nBlocks:\n\nhttps://drive.google.com/file/d/1HGfwIIkanQ7DjdYnoZCP1P2oErLragaz/view?usp=drivesdk",
-      "url": "https://www.youtube.com/watch?v=QXm0yWDEqgU",
-      "thumbnailUrl": "https://i.ytimg.com/vi/QXm0yWDEqgU/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "03:50",
-      "durationSeconds": 230,
-      "author": "Toko Network",
-      "channelId": "UCFFdwJdzbnPGiyblQgPsQ5Q",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2020-11-11T12:32:39Z"
-    },
-    {
-      "videoId": "MsVgllseJ6Q",
-      "title": "Sketchware Swipe To Delete Listview [Sketchware Original / Pro/ Revolution]",
-      "description": "Sketchware swipe to delete Listview in Sketchware Original and swipe to dismiss listview in sketchware and swipe to delete items in listview and slide to delete Listview in sketchware\n\nfrequently asked questions:\nswipe to delete items in listview\nswipe to delete items in listview in Sketchware\nhow to make a swipe to delete listview in sketchware\nhow to make a swipe to delete listview application i",
-      "url": "https://www.youtube.com/watch?v=MsVgllseJ6Q",
-      "thumbnailUrl": "https://i.ytimg.com/vi/MsVgllseJ6Q/hqdefault.jpg",
-      "type": "video",
-      "filter": "advanced",
-      "duration": "05:04",
-      "durationSeconds": 304,
-      "author": "Noob No Limit",
-      "channelId": "UCVhPBP_Y1z7rS2U03jbEkSQ",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2020-10-12T22:51:38Z"
-    },
-    {
-      "videoId": "CECY6ocgBK8",
-      "title": "How to add STARTAPP ADS in Sketchware Without XML EDITOR",
-      "description": "please like and subscribe \u2764\ufe0f\n\n- join my group in telegram \nhttps://t.me/joinchat/EAE8FBgvfkltDmZxMBcCuA\n\n- join my channel in telegram \nhttps://t.me/sdanielk\n\nAdmob Rewarded Video Ads in Sketchware\nhttps://youtu.be/nrfljWL6mGk",
-      "url": "https://www.youtube.com/watch?v=CECY6ocgBK8",
-      "thumbnailUrl": "https://i.ytimg.com/vi/CECY6ocgBK8/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "07:36",
-      "durationSeconds": 456,
-      "author": "DartWeave",
-      "channelId": "UCHmoGGez_V6Z5Irhbeb8Ckw",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2020-09-11T21:08:27Z"
-    },
-    {
-      "videoId": "U9dX497wzuI",
-      "title": "How To Put Google Map In Sketchware| Using Google Map API \ud83d\udd25",
-      "description": "Hey guys, \nToday in this tutorial I am going to show you How To Use Google Map In Sketchware . Let's get Started\ud83d\udd25\n\n\ud83d\udcccSUBSCRIBE It's free:- https://bit.ly/2YYp0ht\n\n\ud83d\udcb8 DONATE MONEY: https://bit.ly/3eGpAaJ\n\n--------------------------------------------------------------------------------\n\ud83c\udfac Related Tutorials:-\n1. How to make temple run game in Sketchware:- \nhttps://youtu.be/6Hu5jHHlhqU\n2. Login /Register",
-      "url": "https://www.youtube.com/watch?v=U9dX497wzuI",
-      "thumbnailUrl": "https://i.ytimg.com/vi/U9dX497wzuI/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "04:19",
-      "durationSeconds": 259,
-      "author": "Sketchware Expert",
-      "channelId": "UC-ftALv6BLXJu-z83EwbGCQ",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2020-08-23T14:35:50Z"
-    },
-    {
-      "videoId": "ttwUt97mnQs",
-      "title": "Using Intent Component URL Opening In Another Browser| In Sketchware || Without Codeing \ud83d\udd25",
-      "description": "Hey guys, \nToday in this tutorial I am going to show you Using Intent Component URL Opening In Another Browser| In Sketchware || Without Codeing \ud83d\udd25\n\n\ud83d\udcccSUBSCRIBE It's free:- https://bit.ly/2YYp0ht\n--------------------------------------------------------------------------------\n\ud83c\udfac Related Tutorials:-\n1. How to make temple run game in Sketchware:- \nhttps://youtu.be/6Hu5jHHlhqU\n2. Login /Register activit",
-      "url": "https://www.youtube.com/watch?v=ttwUt97mnQs",
-      "thumbnailUrl": "https://i.ytimg.com/vi/ttwUt97mnQs/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "07:21",
-      "durationSeconds": 441,
-      "author": "Sketchware Expert",
-      "channelId": "UC-ftALv6BLXJu-z83EwbGCQ",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2020-07-05T03:05:41Z"
-    },
-    {
-      "videoId": "AcFudDLS7cI",
-      "title": "How to Apply Email Verification Feature of Firebase in Sketchware",
-      "description": "Hello friends in this video we have shown How to Apply Email Verification Feature of Firebase in Sketchware. Hope you all will like the video. Do like the video. Also do subscribe our channel for more such videos. Hope you will learn something new from the video. Also if you get any issues in this then do bring it into our notice so that we can solve it.\n\nThe code used:- \n\nCheck pinned comment.\n\n#",
-      "url": "https://www.youtube.com/watch?v=AcFudDLS7cI",
-      "thumbnailUrl": "https://i.ytimg.com/vi/AcFudDLS7cI/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "05:13",
-      "durationSeconds": 313,
-      "author": "Sketchware Help",
-      "channelId": "UC6QYFUiYDCafFIXWtB04kRw",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2019-06-24T12:43:31Z"
-    },
-    {
-      "videoId": "1fwF_LXYBZU",
-      "title": "Create webview on sketchware",
-      "description": "Hello friends this is my first sketchware project tutorial which help you to create a webview app using sketchware on your android device...\n\nSketchware tutorial video will more are coming soon about another topics and projects...\n\nIf you like my video please like, comment and subscribe my channel...\n\nThanks for watching \nHave a great day...",
-      "url": "https://www.youtube.com/watch?v=1fwF_LXYBZU",
-      "thumbnailUrl": "https://i.ytimg.com/vi/1fwF_LXYBZU/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "03:42",
-      "durationSeconds": 222,
-      "author": "Tech Of Days",
-      "channelId": "UCaap-CIUsRsXWiqfzoli4_A",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2019-06-05T15:22:59Z"
-    },
-    {
-      "videoId": "tijakj_IlAo",
-      "title": "How to send user entered data to Firebase in Sketchware| Sketchware Firebase DataBase|",
-      "description": "Hello friends in this video we have shown how to send user entered data to firebase Database. Hope you all will like the video. Do like the video. Also do subscribe our channel for more such videos. Hope you will learn something new from the video. Also if you get any issues in this then do bring it into our notice so that we can solve it.\n\n#sketchware #scratch #android #app",
-      "url": "https://www.youtube.com/watch?v=tijakj_IlAo",
-      "thumbnailUrl": "https://i.ytimg.com/vi/tijakj_IlAo/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "05:56",
-      "durationSeconds": 356,
-      "author": "Sketchware Help",
-      "channelId": "UC6QYFUiYDCafFIXWtB04kRw",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2019-03-29T11:59:46Z"
-    },
-    {
-      "videoId": "YDYYod-HPqg",
-      "title": "Saving List Map Data to SQLite Database using Sketchware",
-      "description": "Retrieve Firebase Database then saving to SQLite Database on Android.",
-      "url": "https://www.youtube.com/watch?v=YDYYod-HPqg",
-      "thumbnailUrl": "https://i.ytimg.com/vi/YDYYod-HPqg/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "06:30",
-      "durationSeconds": 390,
-      "author": "simpel unit aplikasi",
-      "channelId": "UCZiDTiAERkGoCciPeFcg1Uw",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2018-11-30T01:19:51Z"
-    },
-    {
-      "videoId": "staEmhMvlF0",
-      "title": "How to Upload in Webview from Sketchware",
-      "description": "#video20 #Sketchware\n\n----------_-------_---------_--------_------\nMake sure you Subscribe\n\n----------_-------_---------_--------_------\nSketchware Plug's \ud83d\udd0c\n\n----------_-------_---------_--------_------\nAll Android YouTuber Should have this 2 Mb App:-\nhttps://youtu.be/WhHILkLAHuw\n\n----------_-------_---------_--------_------\nIf you can't copy codes or download it from Drive just download this 2 Mb",
-      "url": "https://www.youtube.com/watch?v=staEmhMvlF0",
-      "thumbnailUrl": "https://i.ytimg.com/vi/staEmhMvlF0/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "05:32",
-      "durationSeconds": 332,
-      "author": "Codestick\ud83e\udd62",
-      "channelId": "UCYGZ4todIWGIUS1B8ZjML1w",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 18,
-        "engagement": 17,
-        "language": 0
-      },
-      "publishedAt": "2018-08-27T21:13:22Z"
-    },
-    {
-      "videoId": "b2taciKaCjU",
-      "title": "How to save data for later use (SharedPreferences) - Skechware(Android) tutorial",
-      "description": "This tutorial describes the procedures to save data for later use (SharedPreferences) in Sketchware.\n\nGet started with Sketchware and make your own apps for your android in your android with an easy to use UI.\n\nDownload Sketchware: https://play.google.com/store/apps/details?id=com.besome.sketch",
-      "url": "https://www.youtube.com/watch?v=b2taciKaCjU",
-      "thumbnailUrl": "https://i.ytimg.com/vi/b2taciKaCjU/hqdefault.jpg",
-      "type": "video",
-      "filter": "beginner",
-      "duration": "03:35",
-      "durationSeconds": 215,
-      "author": "Distro Studios",
-      "channelId": "UCfDrxs5lxf55MfHi1gF2b2Q",
-      "isTrustedChannel": false,
-      "sourceType": "youtube_indexed",
-      "discoveryMethod": "keyword_search",
-      "score": 35,
-      "scoreBreakdown": {
-        "trusted": 0,
-        "recency": 0,
-        "relevance": 12,
-        "engagement": 23,
-        "language": 0
-      },
-      "publishedAt": "2017-01-13T16:09:38Z"
     }
   ]
 }
